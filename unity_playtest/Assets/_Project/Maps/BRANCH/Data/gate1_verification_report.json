@@ -1,0 +1,21 @@
+﻿{
+  "gate1_passed": true,
+  "checks": [
+    "MOBA_Purge_Violations=0",
+    "ZoneCallouts=20",
+    "DestructibleShutters=3",
+    "BuyBarriers=3G/6R",
+    "SpikeSites=2 (Plant=4s, Defuse=7s, Blast=29m)",
+    "Camera_AvoidObstacles=True, MaxStandingCamY=2.121m (<=2.13m), FOV=56->40",
+    "HeroSpeeds=5.2/6.4/3/2.4 m/s, VaultMax=1.1m",
+    "Forbidden_1p35_2p25_Walls=0",
+    "Route_ATK_Main_A_Choke=20.6m/3.95s",
+    "Route_ATK_Main_B_Choke=20.1m/3.87s",
+    "Route_ATK_Mid_Contest=15.9m/3.05s",
+    "Route_DEF_Mid_Contest=16.5m/3.18s",
+    "Route_DEF_CT_Safe_A_to_B=82.2m/12.85s",
+    "Route_DEF_Mid_Fast_A_to_B_Footbridge=58.7m/9.17s"
+  ],
+  "issues": [
+  ]
+}

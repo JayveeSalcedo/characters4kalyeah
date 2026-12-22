@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_BRANCH_VFX_BuyBarrier_FloorCrack_V6
+  m_Shader: {fileID: 4800000, guid: e4a91f7c3b204d8e9a61c5f082b74d19, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2990
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _CoreBoostHDR: 1.58
+    - _CrackFrequency: 1.15
+    - _CrackJaggedness: 0.92
+    - _CrackWidthUV: 0.026
+    - _EndFadeUV: 0.075
+    - _FloorBleedStrength: 0.4
+    - _PulseSpeed: 0.95
+    m_Colors:
+    - _AttackerColor: {r: 0.22, g: 0.8, b: 1, a: 1}
+    - _CoreColor: {r: 0.76, g: 0.97, b: 1, a: 1}
+    - _DefenderColor: {r: 0.96, g: 0.22, b: 0.3, a: 1}
+    - _RimDarkColor: {r: 0.04, g: 0.09, b: 0.15, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

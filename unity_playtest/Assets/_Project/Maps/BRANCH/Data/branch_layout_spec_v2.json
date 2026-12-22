@@ -1,0 +1,5067 @@
+{
+  "schema_version": "2.2.0-plant-defuse-tps",
+  "map_id": "BRANCH",
+  "subtitle": "14d35m29sN 120d58m34sE // Calle Escolta 1896 to Avenida LRT 2026 - 5v5 Plant & Defuse TPS",
+  "mode": "5v5_PlantDefuse_TPS",
+  "moba_entities": 0,
+  "source_minimap": "c:/Users/Jnorlynne/Downloads/maps/branch_minimap.png",
+  "metrics": {
+    "playable_width_m": 76.15,
+    "playable_depth_m": 76.15,
+    "minimap_px_per_m": 20.8,
+    "bounds_min_x": -38.075,
+    "bounds_max_x": 38.075,
+    "bounds_min_z": -38.075,
+    "bounds_max_z": 38.075,
+    "hero_standing_height_m": 1.3,
+    "hero_crouch_height_m": 0.85,
+    "hero_capsule_radius_m": 0.3,
+    "hero_eye_height_m": 1.17,
+    "hero_muzzle_height_m": 0.96,
+    "hero_crouch_muzzle_height_m": 0.62,
+    "camera_vfov_hip_deg": 56.0,
+    "camera_vfov_ads_deg": 40.0,
+    "camera_ads_sens_mult": 0.685,
+    "camera_pivot_y_stand_m": 1.02,
+    "camera_shoulder_y_stand_m": 0.16,
+    "camera_pivot_y_crouch_m": 0.72,
+    "camera_shoulder_y_crouch_m": 0.14,
+    "camera_shoulder_x_hip_m": 0.48,
+    "camera_shoulder_x_ads_m": 0.46,
+    "camera_boom_hip_m": 2.4,
+    "camera_boom_ads_m": 1.5,
+    "camera_boom_down_min_m": 1.22,
+    "camera_boom_up_min_m": 1.4,
+    "camera_pitch_min_deg": -48.0,
+    "camera_pitch_max_deg": 56.0,
+    "camera_max_standing_y_m": 2.13,
+    "camera_radius_m": 0.2,
+    "speed_rifle_mps": 5.2,
+    "speed_melee_mps": 6.4,
+    "speed_silent_walk_mps": 3.0,
+    "speed_crouch_mps": 2.4,
+    "ground_accel_mps2": 46.0,
+    "accurate_deadzone_mps": 1.45,
+    "jump_height_m": 1.05,
+    "gravity_mps2": -20.0,
+    "low_vault_max_m": 1.1,
+    "footstep_radius_m": 24.0,
+    "footstep_radius_metal_bridge_m": 30.0,
+    "shutter_shatter_audio_m": 55.0,
+    "spike_tap_audio_m": 60.0,
+    "spike_blast_radius_m": 29.0,
+    "elev_mid_main_m": 0.0,
+    "elev_sites_m": 0.36,
+    "elev_heaven_m": 3.8,
+    "heaven_soffit_m": 3.45,
+    "elev_underpass_floor_m": -1.8,
+    "elev_underpass_portal_soffit_m": 1.8,
+    "underpass_clear_headroom_m": 3.6,
+    "crouch_solid_max_m": 0.85,
+    "parapet_open_rail_top_m": 1.05,
+    "forbidden_cover_band_min_m": 1.35,
+    "forbidden_cover_band_max_m": 2.25,
+    "full_blocker_floor_m": 2.35,
+    "full_blocker_target_min_m": 2.45,
+    "full_blocker_target_max_m": 2.6,
+    "soffit_hard_floor_m": 3.4,
+    "primary_choke_min_m": 4.4,
+    "primary_choke_max_m": 4.8,
+    "destructible_width_min_m": 4.0,
+    "destructible_width_max_m": 4.4,
+    "smoke_diameter_m": 8.2,
+    "smoke_min_height_m": 3.4,
+    "buy_phase_s": 30.0,
+    "pistol_buy_phase_s": 45.0,
+    "live_round_s": 100.0,
+    "spike_plant_s": 4.0,
+    "spike_defuse_s": 7.0,
+    "spike_half_defuse_s": 3.5,
+    "spike_detonate_s": 45.0,
+    "post_round_s": 7.0
+  },
+  "zones": [
+    {
+      "id": "Attacker_Spawn",
+      "era": "TimeForkMid",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": 0.0,
+        "y": 2.75,
+        "z": -32.038
+      },
+      "size": {
+        "x": 42.0,
+        "y": 6.5,
+        "z": 12.075
+      },
+      "yaw_deg": 0.0,
+      "min_x": -21.0,
+      "max_x": 21.0,
+      "min_y": -0.5,
+      "max_y": 6.0,
+      "min_z": -38.075,
+      "max_z": -26.0,
+      "display_name": "Attacker Spawn",
+      "priority": 12,
+      "elevation_m": 0.0,
+      "surface_type": "asphalt_cobble",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.24,
+        "g": 0.84,
+        "b": 0.66,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Sangang_Daan",
+      "era": "TimeForkMid",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -1.0,
+        "y": 2.75,
+        "z": -20.25
+      },
+      "size": {
+        "x": 61.6,
+        "y": 6.5,
+        "z": 11.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": -31.8,
+      "max_x": 29.8,
+      "min_y": -0.5,
+      "max_y": 6.0,
+      "min_z": -26.0,
+      "max_z": -14.5,
+      "display_name": "Sangang-Daan",
+      "priority": 10,
+      "elevation_m": 0.0,
+      "surface_type": "asphalt_cobble",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.24,
+        "g": 0.84,
+        "b": 0.66,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Calle_Escolta",
+      "era": "Colonial1896",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -25.1,
+        "y": 2.75,
+        "z": -4.15
+      },
+      "size": {
+        "x": 13.4,
+        "y": 6.5,
+        "z": 20.7
+      },
+      "yaw_deg": 0.0,
+      "min_x": -31.8,
+      "max_x": -18.4,
+      "min_y": -0.5,
+      "max_y": 6.0,
+      "min_z": -14.5,
+      "max_z": 6.2,
+      "display_name": "Calle Escolta",
+      "priority": 10,
+      "elevation_m": 0.0,
+      "surface_type": "piedra_china",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.95,
+        "g": 0.72,
+        "b": 0.42,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "A_Cloister",
+      "era": "Colonial1896",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -34.938,
+        "y": 2.2,
+        "z": 18.2
+      },
+      "size": {
+        "x": 6.275,
+        "y": 4.4,
+        "z": 18.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": -38.075,
+      "max_x": -31.8,
+      "min_y": 0.0,
+      "max_y": 4.4,
+      "min_z": 8.8,
+      "max_z": 27.6,
+      "display_name": "A Cloister",
+      "priority": 16,
+      "elevation_m": 0.36,
+      "surface_type": "piedra_china",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.95,
+        "g": 0.72,
+        "b": 0.42,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "A_Site_1896Plaza",
+      "era": "Colonial1896",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -22.1,
+        "y": 3.0,
+        "z": 16.2
+      },
+      "size": {
+        "x": 19.4,
+        "y": 6.0,
+        "z": 20.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": -31.8,
+      "max_x": -12.4,
+      "min_y": 0.0,
+      "max_y": 6.0,
+      "min_z": 6.2,
+      "max_z": 26.2,
+      "display_name": "A Site \u00b7 1896 Plaza",
+      "priority": 15,
+      "elevation_m": 0.36,
+      "surface_type": "piedra_china",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.95,
+        "g": 0.72,
+        "b": 0.42,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "A_Azotea",
+      "era": "Colonial1896",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -12.25,
+        "y": 5.65,
+        "z": 16.1
+      },
+      "size": {
+        "x": 9.1,
+        "y": 4.7,
+        "z": 9.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": -16.8,
+      "max_x": -7.7,
+      "min_y": 3.3,
+      "max_y": 8.0,
+      "min_z": 11.2,
+      "max_z": 21.0,
+      "display_name": "A Azotea",
+      "priority": 24,
+      "elevation_m": 3.8,
+      "surface_type": "stone_terrace",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.95,
+        "g": 0.72,
+        "b": 0.42,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Estero_Bridge",
+      "era": "Colonial1896",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -20.5,
+        "y": 2.75,
+        "z": 31.1
+      },
+      "size": {
+        "x": 21.0,
+        "y": 6.5,
+        "z": 9.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": -31.0,
+      "max_x": -10.0,
+      "min_y": -0.5,
+      "max_y": 6.0,
+      "min_z": 26.2,
+      "max_z": 36.0,
+      "display_name": "Estero Bridge",
+      "priority": 14,
+      "elevation_m": 0.36,
+      "surface_type": "stone_bridge",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.95,
+        "g": 0.72,
+        "b": 0.42,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Mid_Escolta",
+      "era": "TimeForkMid",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -0.4,
+        "y": 2.75,
+        "z": -9.65
+      },
+      "size": {
+        "x": 15.2,
+        "y": 6.5,
+        "z": 9.7
+      },
+      "yaw_deg": 0.0,
+      "min_x": -8.0,
+      "max_x": 7.2,
+      "min_y": -0.5,
+      "max_y": 6.0,
+      "min_z": -14.5,
+      "max_z": -4.8,
+      "display_name": "Mid Escolta",
+      "priority": 10,
+      "elevation_m": 0.0,
+      "surface_type": "asphalt_cobble",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.84,
+        "g": 0.8,
+        "b": 0.68,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Mid_Arcade",
+      "era": "TimeForkMid",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -0.9,
+        "y": 1.475,
+        "z": 6.35
+      },
+      "size": {
+        "x": 14.2,
+        "y": 3.95,
+        "z": 22.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": -8.0,
+      "max_x": 6.2,
+      "min_y": -0.5,
+      "max_y": 3.45,
+      "min_z": -4.8,
+      "max_z": 17.5,
+      "display_name": "Mid Arcade",
+      "priority": 12,
+      "elevation_m": 0.0,
+      "surface_type": "concrete_cobble",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.84,
+        "g": 0.8,
+        "b": 0.68,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Zaguan",
+      "era": "Colonial1896",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -13.6,
+        "y": 1.85,
+        "z": -2.4
+      },
+      "size": {
+        "x": 11.2,
+        "y": 4.7,
+        "z": 4.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": -19.2,
+      "max_x": -8.0,
+      "min_y": -0.5,
+      "max_y": 4.2,
+      "min_z": -4.8,
+      "max_z": 0.0,
+      "display_name": "Zaguan",
+      "priority": 16,
+      "elevation_m": 0.0,
+      "surface_type": "piedra_china",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.95,
+        "g": 0.72,
+        "b": 0.42,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Imprenta",
+      "era": "Colonial1896",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -15.7,
+        "y": 1.85,
+        "z": 3.1
+      },
+      "size": {
+        "x": 6.6,
+        "y": 4.7,
+        "z": 6.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -19.0,
+      "max_x": -12.4,
+      "min_y": -0.5,
+      "max_y": 4.2,
+      "min_z": 0.0,
+      "max_z": 6.2,
+      "display_name": "Imprenta",
+      "priority": 18,
+      "elevation_m": 0.0,
+      "surface_type": "hardwood_stone",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.95,
+        "g": 0.72,
+        "b": 0.42,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Karinderya",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": 10.9,
+        "y": 1.85,
+        "z": -3.8
+      },
+      "size": {
+        "x": 10.2,
+        "y": 4.7,
+        "z": 6.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 5.8,
+      "max_x": 16.0,
+      "min_y": -0.5,
+      "max_y": 4.2,
+      "min_z": -6.8,
+      "max_z": -0.8,
+      "display_name": "Karinderya",
+      "priority": 18,
+      "elevation_m": 0.0,
+      "surface_type": "ceramic_concrete",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.28,
+        "g": 0.78,
+        "b": 0.96,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Mid_Footbridge",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": 0.05,
+        "y": 5.8,
+        "z": 14.9
+      },
+      "size": {
+        "x": 15.5,
+        "y": 4.8,
+        "z": 4.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": -7.7,
+      "max_x": 7.8,
+      "min_y": 3.4,
+      "max_y": 8.2,
+      "min_z": 12.6,
+      "max_z": 17.2,
+      "display_name": "Mid Footbridge",
+      "priority": 28,
+      "elevation_m": 3.8,
+      "surface_type": "metal_bridge",
+      "footstep_radius_m": 30.0,
+      "accent_color": {
+        "r": 0.28,
+        "g": 0.78,
+        "b": 0.96,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Bridge_Gate",
+      "era": "TimeForkMid",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": -0.3,
+        "y": 1.85,
+        "z": 22.75
+      },
+      "size": {
+        "x": 11.0,
+        "y": 4.7,
+        "z": 10.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": -5.8,
+      "max_x": 5.2,
+      "min_y": -0.5,
+      "max_y": 4.2,
+      "min_z": 17.5,
+      "max_z": 28.0,
+      "display_name": "Bridge Gate",
+      "priority": 14,
+      "elevation_m": 0.0,
+      "surface_type": "concrete",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.92,
+        "g": 0.44,
+        "b": 0.44,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "B_Avenida",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": 22.7,
+        "y": 2.75,
+        "z": -4.25
+      },
+      "size": {
+        "x": 14.2,
+        "y": 6.5,
+        "z": 20.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": 15.6,
+      "max_x": 29.8,
+      "min_y": -0.5,
+      "max_y": 6.0,
+      "min_z": -14.5,
+      "max_z": 6.0,
+      "display_name": "B Avenida",
+      "priority": 10,
+      "elevation_m": 0.0,
+      "surface_type": "asphalt",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.28,
+        "g": 0.78,
+        "b": 0.96,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "B_Concourse",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": 12.1,
+        "y": 5.65,
+        "z": 16.2
+      },
+      "size": {
+        "x": 8.6,
+        "y": 4.7,
+        "z": 10.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 7.8,
+      "max_x": 16.4,
+      "min_y": 3.3,
+      "max_y": 8.0,
+      "min_z": 11.2,
+      "max_z": 21.2,
+      "display_name": "B Concourse",
+      "priority": 24,
+      "elevation_m": 3.8,
+      "surface_type": "concrete",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.28,
+        "g": 0.78,
+        "b": 0.96,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "B_Site_LRTCarriedo",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": 22.1,
+        "y": 3.0,
+        "z": 15.2
+      },
+      "size": {
+        "x": 17.4,
+        "y": 6.0,
+        "z": 18.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": 13.4,
+      "max_x": 30.8,
+      "min_y": 0.0,
+      "max_y": 6.0,
+      "min_z": 6.0,
+      "max_z": 24.4,
+      "display_name": "B Site \u00b7 LRT Carriedo",
+      "priority": 15,
+      "elevation_m": 0.36,
+      "surface_type": "concrete",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.28,
+        "g": 0.78,
+        "b": 0.96,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "B_Underpass",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": 34.438,
+        "y": 0.0,
+        "z": 16.0
+      },
+      "size": {
+        "x": 7.275,
+        "y": 4.4,
+        "z": 20.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.8,
+      "max_x": 38.075,
+      "min_y": -2.2,
+      "max_y": 2.2,
+      "min_z": 6.0,
+      "max_z": 26.0,
+      "display_name": "B Underpass",
+      "priority": 26,
+      "elevation_m": -1.8,
+      "surface_type": "subway_tile",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.28,
+        "g": 0.78,
+        "b": 0.96,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "LRT_Ramp",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": 24.5,
+        "y": 2.75,
+        "z": 30.2
+      },
+      "size": {
+        "x": 13.0,
+        "y": 6.5,
+        "z": 11.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": 18.0,
+      "max_x": 31.0,
+      "min_y": -0.5,
+      "max_y": 6.0,
+      "min_z": 24.4,
+      "max_z": 36.0,
+      "display_name": "LRT Ramp",
+      "priority": 14,
+      "elevation_m": 0.36,
+      "surface_type": "concrete",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.28,
+        "g": 0.78,
+        "b": 0.96,
+        "a": 1.0
+      }
+    },
+    {
+      "id": "Defender_Spawn",
+      "era": "TimeForkMid",
+      "fbx_slot": "Zone_Volume",
+      "center": {
+        "x": 4.0,
+        "y": 2.75,
+        "z": 33.038
+      },
+      "size": {
+        "x": 28.0,
+        "y": 6.5,
+        "z": 10.075
+      },
+      "yaw_deg": 0.0,
+      "min_x": -10.0,
+      "max_x": 18.0,
+      "min_y": -0.5,
+      "max_y": 6.0,
+      "min_z": 28.0,
+      "max_z": 38.075,
+      "display_name": "Defender Spawn",
+      "priority": 12,
+      "elevation_m": 0.0,
+      "surface_type": "concrete_stone",
+      "footstep_radius_m": 24.0,
+      "accent_color": {
+        "r": 0.92,
+        "g": 0.44,
+        "b": 0.44,
+        "a": 1.0
+      }
+    }
+  ],
+  "floors": [
+    {
+      "id": "Floor_AttackerSpawn_South",
+      "era": "TimeForkMid",
+      "fbx_slot": "Floor_AsphaltCobble",
+      "center": {
+        "x": 0.0,
+        "y": -0.25,
+        "z": -32.038
+      },
+      "size": {
+        "x": 42.0,
+        "y": 0.5,
+        "z": 12.075
+      },
+      "yaw_deg": 0.0,
+      "min_x": -21.0,
+      "max_x": 21.0,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": -38.075,
+      "max_z": -26.0,
+      "walk_surface": "asphalt_cobble"
+    },
+    {
+      "id": "Floor_SangangDaan_Fork",
+      "era": "TimeForkMid",
+      "fbx_slot": "Floor_AsphaltCobble",
+      "center": {
+        "x": -1.0,
+        "y": -0.25,
+        "z": -20.25
+      },
+      "size": {
+        "x": 61.6,
+        "y": 0.5,
+        "z": 11.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": -31.8,
+      "max_x": 29.8,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": -26.0,
+      "max_z": -14.5,
+      "walk_surface": "asphalt_cobble"
+    },
+    {
+      "id": "Floor_CalleEscolta",
+      "era": "Colonial1896",
+      "fbx_slot": "Floor_PiedraChina",
+      "center": {
+        "x": -25.1,
+        "y": -0.25,
+        "z": -4.15
+      },
+      "size": {
+        "x": 13.4,
+        "y": 0.5,
+        "z": 20.7
+      },
+      "yaw_deg": 0.0,
+      "min_x": -31.8,
+      "max_x": -18.4,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": -14.5,
+      "max_z": 6.2,
+      "walk_surface": "piedra_china"
+    },
+    {
+      "id": "Floor_MidEscolta",
+      "era": "TimeForkMid",
+      "fbx_slot": "Floor_AsphaltCobble",
+      "center": {
+        "x": -0.4,
+        "y": -0.25,
+        "z": -9.65
+      },
+      "size": {
+        "x": 15.2,
+        "y": 0.5,
+        "z": 9.7
+      },
+      "yaw_deg": 0.0,
+      "min_x": -8.0,
+      "max_x": 7.2,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": -14.5,
+      "max_z": -4.8,
+      "walk_surface": "asphalt_cobble"
+    },
+    {
+      "id": "Floor_MidArcade",
+      "era": "TimeForkMid",
+      "fbx_slot": "Floor_ConcreteCobble",
+      "center": {
+        "x": -0.9,
+        "y": -0.25,
+        "z": 6.35
+      },
+      "size": {
+        "x": 14.2,
+        "y": 0.5,
+        "z": 22.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": -8.0,
+      "max_x": 6.2,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": -4.8,
+      "max_z": 17.5,
+      "walk_surface": "concrete_cobble"
+    },
+    {
+      "id": "Floor_Zaguan",
+      "era": "Colonial1896",
+      "fbx_slot": "Floor_PiedraChina",
+      "center": {
+        "x": -13.6,
+        "y": -0.25,
+        "z": -2.4
+      },
+      "size": {
+        "x": 11.2,
+        "y": 0.5,
+        "z": 4.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": -19.2,
+      "max_x": -8.0,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": -4.8,
+      "max_z": 0.0,
+      "walk_surface": "piedra_china"
+    },
+    {
+      "id": "Floor_Imprenta",
+      "era": "Colonial1896",
+      "fbx_slot": "Floor_HardwoodStone",
+      "center": {
+        "x": -15.7,
+        "y": -0.25,
+        "z": 2.7
+      },
+      "size": {
+        "x": 6.6,
+        "y": 0.5,
+        "z": 5.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": -19.0,
+      "max_x": -12.4,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": 0.0,
+      "max_z": 5.4,
+      "walk_surface": "hardwood_stone"
+    },
+    {
+      "id": "Floor_Karinderya",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Floor_CeramicConcrete",
+      "center": {
+        "x": 10.9,
+        "y": -0.25,
+        "z": -3.8
+      },
+      "size": {
+        "x": 10.2,
+        "y": 0.5,
+        "z": 6.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 5.8,
+      "max_x": 16.0,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": -6.8,
+      "max_z": -0.8,
+      "walk_surface": "ceramic_concrete"
+    },
+    {
+      "id": "Floor_BridgeGate",
+      "era": "TimeForkMid",
+      "fbx_slot": "Floor_Concrete",
+      "center": {
+        "x": -0.3,
+        "y": -0.25,
+        "z": 22.75
+      },
+      "size": {
+        "x": 11.0,
+        "y": 0.5,
+        "z": 10.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": -5.8,
+      "max_x": 5.2,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": 17.5,
+      "max_z": 28.0,
+      "walk_surface": "concrete"
+    },
+    {
+      "id": "Floor_BAvenida",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Floor_Asphalt",
+      "center": {
+        "x": 22.7,
+        "y": -0.25,
+        "z": -4.25
+      },
+      "size": {
+        "x": 14.2,
+        "y": 0.5,
+        "z": 20.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": 15.6,
+      "max_x": 29.8,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": -14.5,
+      "max_z": 6.0,
+      "walk_surface": "asphalt"
+    },
+    {
+      "id": "Floor_DefenderSpawn",
+      "era": "TimeForkMid",
+      "fbx_slot": "Floor_ConcreteStone",
+      "center": {
+        "x": 1.2,
+        "y": -0.25,
+        "z": 32.75
+      },
+      "size": {
+        "x": 58.4,
+        "y": 0.5,
+        "z": 9.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": -28.0,
+      "max_x": 30.4,
+      "min_y": -0.5,
+      "max_y": 0.0,
+      "min_z": 28.0,
+      "max_z": 37.5,
+      "walk_surface": "concrete_stone"
+    },
+    {
+      "id": "Floor_ASite_1896Plaza",
+      "era": "Colonial1896",
+      "fbx_slot": "Floor_PiedraChina",
+      "center": {
+        "x": -24.3,
+        "y": -0.07,
+        "z": 16.2
+      },
+      "size": {
+        "x": 15.0,
+        "y": 0.86,
+        "z": 20.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": -31.8,
+      "max_x": -16.8,
+      "min_y": -0.5,
+      "max_y": 0.36,
+      "min_z": 6.2,
+      "max_z": 26.2,
+      "walk_surface": "piedra_china"
+    },
+    {
+      "id": "Floor_ASite_SE_ImprentaLanding",
+      "era": "Colonial1896",
+      "fbx_slot": "Floor_PiedraChina",
+      "center": {
+        "x": -15.1,
+        "y": -0.07,
+        "z": 10.1
+      },
+      "size": {
+        "x": 5.4,
+        "y": 0.86,
+        "z": 9.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": -17.8,
+      "max_x": -12.4,
+      "min_y": -0.5,
+      "max_y": 0.36,
+      "min_z": 5.4,
+      "max_z": 14.8,
+      "walk_surface": "piedra_china"
+    },
+    {
+      "id": "Floor_ACloister",
+      "era": "Colonial1896",
+      "fbx_slot": "Floor_PiedraChina",
+      "center": {
+        "x": -34.938,
+        "y": -0.07,
+        "z": 18.2
+      },
+      "size": {
+        "x": 6.275,
+        "y": 0.86,
+        "z": 18.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": -38.075,
+      "max_x": -31.8,
+      "min_y": -0.5,
+      "max_y": 0.36,
+      "min_z": 8.8,
+      "max_z": 27.6,
+      "walk_surface": "piedra_china"
+    },
+    {
+      "id": "Floor_EsteroBridge_South",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_EsteroBridge_TwinArch",
+      "center": {
+        "x": -22.75,
+        "y": -0.07,
+        "z": 27.5
+      },
+      "size": {
+        "x": 14.5,
+        "y": 0.86,
+        "z": 2.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": -30.0,
+      "max_x": -15.5,
+      "min_y": -0.5,
+      "max_y": 0.36,
+      "min_z": 26.2,
+      "max_z": 28.8,
+      "walk_surface": "stone_bridge"
+    },
+    {
+      "id": "Floor_BSite_LRTCarriedo",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Floor_Concrete",
+      "center": {
+        "x": 23.6,
+        "y": -0.07,
+        "z": 15.2
+      },
+      "size": {
+        "x": 14.4,
+        "y": 0.86,
+        "z": 18.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": 16.4,
+      "max_x": 30.8,
+      "min_y": -0.5,
+      "max_y": 0.36,
+      "min_z": 6.0,
+      "max_z": 24.4,
+      "walk_surface": "concrete"
+    },
+    {
+      "id": "Floor_BSite_SW_ConcourseLanding",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Floor_Concrete",
+      "center": {
+        "x": 14.9,
+        "y": -0.07,
+        "z": 10.7
+      },
+      "size": {
+        "x": 3.0,
+        "y": 0.86,
+        "z": 8.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": 13.4,
+      "max_x": 16.4,
+      "min_y": -0.5,
+      "max_y": 0.36,
+      "min_z": 6.6,
+      "max_z": 14.8,
+      "walk_surface": "concrete"
+    },
+    {
+      "id": "Floor_LRTRamp_South",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Floor_Concrete",
+      "center": {
+        "x": 25.65,
+        "y": -0.07,
+        "z": 25.8
+      },
+      "size": {
+        "x": 10.3,
+        "y": 0.86,
+        "z": 2.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": 20.5,
+      "max_x": 30.8,
+      "min_y": -0.5,
+      "max_y": 0.36,
+      "min_z": 24.4,
+      "max_z": 27.2,
+      "walk_surface": "concrete"
+    },
+    {
+      "id": "Floor_BUnderpass_NorthLanding",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Floor_Concrete",
+      "center": {
+        "x": 34.1,
+        "y": -0.07,
+        "z": 25.15
+      },
+      "size": {
+        "x": 7.4,
+        "y": 0.86,
+        "z": 1.7
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.4,
+      "max_x": 37.8,
+      "min_y": -0.5,
+      "max_y": 0.36,
+      "min_z": 24.3,
+      "max_z": 26.0,
+      "walk_surface": "concrete"
+    },
+    {
+      "id": "Floor_BUnderpass_SouthLanding",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Floor_Concrete",
+      "center": {
+        "x": 34.1,
+        "y": -0.07,
+        "z": 6.65
+      },
+      "size": {
+        "x": 7.4,
+        "y": 0.86,
+        "z": 1.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.4,
+      "max_x": 37.8,
+      "min_y": -0.5,
+      "max_y": 0.36,
+      "min_z": 6.0,
+      "max_z": 7.3,
+      "walk_surface": "concrete"
+    },
+    {
+      "id": "Floor_BUnderpass_Trench",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_QuiapoUnderpass_TunnelBay",
+      "center": {
+        "x": 34.3,
+        "y": -2.05,
+        "z": 15.8
+      },
+      "size": {
+        "x": 7.0,
+        "y": 0.5,
+        "z": 9.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.8,
+      "max_x": 37.8,
+      "min_y": -2.3,
+      "max_y": -1.8,
+      "min_z": 11.0,
+      "max_z": 20.6,
+      "walk_surface": "subway_tile"
+    },
+    {
+      "id": "Floor_AAzotea_Deck_North",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Azotea_Terrace_4m",
+      "center": {
+        "x": -12.25,
+        "y": 3.625,
+        "z": 17.9
+      },
+      "size": {
+        "x": 9.1,
+        "y": 0.35,
+        "z": 6.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -16.8,
+      "max_x": -7.7,
+      "min_y": 3.45,
+      "max_y": 3.8,
+      "min_z": 14.8,
+      "max_z": 21.0,
+      "walk_surface": "stone_terrace"
+    },
+    {
+      "id": "Floor_AAzotea_Deck_SE",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Azotea_Terrace_4m",
+      "center": {
+        "x": -10.725,
+        "y": 3.625,
+        "z": 13.0
+      },
+      "size": {
+        "x": 6.05,
+        "y": 0.35,
+        "z": 3.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": -13.75,
+      "max_x": -7.7,
+      "min_y": 3.45,
+      "max_y": 3.8,
+      "min_z": 11.2,
+      "max_z": 14.8,
+      "walk_surface": "stone_terrace"
+    },
+    {
+      "id": "Floor_MidFootbridge_Deck",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_MidFootbridge_DPWH_16m",
+      "center": {
+        "x": 0.05,
+        "y": 3.625,
+        "z": 14.9
+      },
+      "size": {
+        "x": 15.5,
+        "y": 0.35,
+        "z": 4.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -7.7,
+      "max_x": 7.8,
+      "min_y": 3.45,
+      "max_y": 3.8,
+      "min_z": 12.8,
+      "max_z": 17.0,
+      "walk_surface": "metal_bridge",
+      "footstep_radius_m": 30.0
+    },
+    {
+      "id": "Floor_BConcourse_Deck_North",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_Concourse_Deck_4m",
+      "center": {
+        "x": 12.1,
+        "y": 3.625,
+        "z": 18.0
+      },
+      "size": {
+        "x": 8.6,
+        "y": 0.35,
+        "z": 6.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": 7.8,
+      "max_x": 16.4,
+      "min_y": 3.45,
+      "max_y": 3.8,
+      "min_z": 14.8,
+      "max_z": 21.2,
+      "walk_surface": "concrete"
+    },
+    {
+      "id": "Floor_BConcourse_Deck_SW",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_Concourse_Deck_4m",
+      "center": {
+        "x": 10.6,
+        "y": 3.625,
+        "z": 13.0
+      },
+      "size": {
+        "x": 5.6,
+        "y": 0.35,
+        "z": 3.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": 7.8,
+      "max_x": 13.4,
+      "min_y": 3.45,
+      "max_y": 3.8,
+      "min_z": 11.2,
+      "max_z": 14.8,
+      "walk_surface": "concrete"
+    }
+  ],
+  "stairs": [
+    {
+      "id": "Stair_ASite_To_AAzotea",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Azotea_Stair_2p6m",
+      "start": {
+        "x": -15.05,
+        "y": 0.36,
+        "z": 8.6
+      },
+      "end": {
+        "x": -15.05,
+        "y": 3.8,
+        "z": 14.8
+      },
+      "width_m": 2.6,
+      "rise_m": 3.44,
+      "run_m": 6.2,
+      "slope_deg": 29.02,
+      "ramp_proxy_collider": true
+    },
+    {
+      "id": "Stair_MidArcade_To_Footbridge",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_Concourse_Stair_2p6m",
+      "start": {
+        "x": 4.5,
+        "y": 0.0,
+        "z": 5.9
+      },
+      "end": {
+        "x": 4.5,
+        "y": 3.8,
+        "z": 12.8
+      },
+      "width_m": 2.6,
+      "rise_m": 3.8,
+      "run_m": 6.9,
+      "slope_deg": 28.84,
+      "ramp_proxy_collider": true
+    },
+    {
+      "id": "Stair_BSite_To_BConcourse",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_Concourse_Stair_2p6m",
+      "start": {
+        "x": 14.7,
+        "y": 0.36,
+        "z": 8.6
+      },
+      "end": {
+        "x": 14.7,
+        "y": 3.8,
+        "z": 14.8
+      },
+      "width_m": 2.6,
+      "rise_m": 3.44,
+      "run_m": 6.2,
+      "slope_deg": 29.02,
+      "ramp_proxy_collider": true
+    },
+    {
+      "id": "Stair_BUnderpass_North",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_QuiapoUnderpass_Stairwell",
+      "start": {
+        "x": 34.3,
+        "y": 0.36,
+        "z": 24.4
+      },
+      "end": {
+        "x": 34.3,
+        "y": -1.8,
+        "z": 20.4
+      },
+      "width_m": 3.8,
+      "rise_m": 2.16,
+      "run_m": 4.0,
+      "slope_deg": 28.37,
+      "ramp_proxy_collider": true
+    },
+    {
+      "id": "Stair_BUnderpass_South",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_QuiapoUnderpass_Stairwell",
+      "start": {
+        "x": 34.3,
+        "y": 0.36,
+        "z": 7.2
+      },
+      "end": {
+        "x": 34.3,
+        "y": -1.8,
+        "z": 11.2
+      },
+      "width_m": 3.8,
+      "rise_m": 2.16,
+      "run_m": 4.0,
+      "slope_deg": 28.37,
+      "ramp_proxy_collider": true
+    },
+    {
+      "id": "StepRamp_CalleEscolta_To_ASite",
+      "era": "Colonial1896",
+      "fbx_slot": "StepRamp_Stone_0p36m",
+      "start": {
+        "x": -25.2,
+        "y": 0.0,
+        "z": 5.4
+      },
+      "end": {
+        "x": -25.2,
+        "y": 0.36,
+        "z": 6.4
+      },
+      "width_m": 4.6,
+      "rise_m": 0.36,
+      "run_m": 1.0,
+      "slope_deg": 19.8,
+      "ramp_proxy_collider": true
+    },
+    {
+      "id": "StepRamp_Imprenta_To_ASite",
+      "era": "Colonial1896",
+      "fbx_slot": "StepRamp_Stone_0p36m",
+      "start": {
+        "x": -15.7,
+        "y": 0.0,
+        "z": 5.2
+      },
+      "end": {
+        "x": -15.7,
+        "y": 0.36,
+        "z": 6.2
+      },
+      "width_m": 4.2,
+      "rise_m": 0.36,
+      "run_m": 1.0,
+      "slope_deg": 19.8,
+      "ramp_proxy_collider": true
+    },
+    {
+      "id": "StepRamp_EsteroBridge_North",
+      "era": "Colonial1896",
+      "fbx_slot": "StepRamp_Stone_0p36m",
+      "start": {
+        "x": -23.0,
+        "y": 0.36,
+        "z": 28.6
+      },
+      "end": {
+        "x": -23.0,
+        "y": 0.0,
+        "z": 29.8
+      },
+      "width_m": 9.6,
+      "rise_m": 0.36,
+      "run_m": 1.2,
+      "slope_deg": 16.7,
+      "ramp_proxy_collider": true
+    },
+    {
+      "id": "StepRamp_BAvenida_To_BSite",
+      "era": "ModernLrt2026",
+      "fbx_slot": "StepRamp_Concrete_0p36m",
+      "start": {
+        "x": 20.2,
+        "y": 0.0,
+        "z": 5.2
+      },
+      "end": {
+        "x": 20.2,
+        "y": 0.36,
+        "z": 6.2
+      },
+      "width_m": 4.6,
+      "rise_m": 0.36,
+      "run_m": 1.0,
+      "slope_deg": 19.8,
+      "ramp_proxy_collider": true
+    },
+    {
+      "id": "StepRamp_LRTRamp_North",
+      "era": "ModernLrt2026",
+      "fbx_slot": "StepRamp_Concrete_0p36m",
+      "start": {
+        "x": 25.2,
+        "y": 0.36,
+        "z": 27.0
+      },
+      "end": {
+        "x": 25.2,
+        "y": 0.0,
+        "z": 28.2
+      },
+      "width_m": 4.6,
+      "rise_m": 0.36,
+      "run_m": 1.2,
+      "slope_deg": 16.7,
+      "ramp_proxy_collider": true
+    }
+  ],
+  "buildings": [
+    {
+      "id": "Bldg_South_AttackerBackwall",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_1896_BahayNaBato_BayA_4m",
+      "center": {
+        "x": 0.0,
+        "y": 4.1,
+        "z": -38.788
+      },
+      "size": {
+        "x": 48.0,
+        "y": 8.2,
+        "z": 1.425
+      },
+      "yaw_deg": 0.0,
+      "min_x": -24.0,
+      "max_x": 24.0,
+      "min_y": 0.0,
+      "max_y": 8.2,
+      "min_z": -39.5,
+      "max_z": -38.075,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_SW_SpawnFlank_West",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_BayA_4m",
+      "center": {
+        "x": -29.538,
+        "y": 4.3,
+        "z": -32.038
+      },
+      "size": {
+        "x": 17.075,
+        "y": 8.6,
+        "z": 12.075
+      },
+      "yaw_deg": 0.0,
+      "min_x": -38.075,
+      "max_x": -21.0,
+      "min_y": 0.0,
+      "max_y": 8.6,
+      "min_z": -38.075,
+      "max_z": -26.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_SE_SpawnFlank_East",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ArcadeBay",
+      "center": {
+        "x": 29.538,
+        "y": 4.3,
+        "z": -32.038
+      },
+      "size": {
+        "x": 17.075,
+        "y": 8.6,
+        "z": 12.075
+      },
+      "yaw_deg": 0.0,
+      "min_x": 21.0,
+      "max_x": 38.075,
+      "min_y": 0.0,
+      "max_y": 8.6,
+      "min_z": -38.075,
+      "max_z": -26.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_West_CalleEscolta_Outer",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_BayB_4m",
+      "center": {
+        "x": -34.938,
+        "y": 4.4,
+        "z": -8.6
+      },
+      "size": {
+        "x": 6.275,
+        "y": 8.8,
+        "z": 34.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": -38.075,
+      "max_x": -31.8,
+      "min_y": 0.0,
+      "max_y": 8.8,
+      "min_z": -26.0,
+      "max_z": 8.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_West_ACloister_OuterWall",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_BayA_4m",
+      "center": {
+        "x": -38.788,
+        "y": 4.4,
+        "z": 18.4
+      },
+      "size": {
+        "x": 1.425,
+        "y": 8.8,
+        "z": 19.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -39.5,
+      "max_x": -38.075,
+      "min_y": 0.0,
+      "max_y": 8.8,
+      "min_z": 8.8,
+      "max_z": 28.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_NW_Estero_Outer",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_BayB_4m",
+      "center": {
+        "x": -33.038,
+        "y": 4.4,
+        "z": 32.838
+      },
+      "size": {
+        "x": 10.075,
+        "y": 8.8,
+        "z": 10.475
+      },
+      "yaw_deg": 0.0,
+      "min_x": -38.075,
+      "max_x": -28.0,
+      "min_y": 0.0,
+      "max_y": 8.8,
+      "min_z": 27.6,
+      "max_z": 38.075,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_North_DefenderBackwall",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_2026_RCShopfront_ArcadeBay",
+      "center": {
+        "x": 1.5,
+        "y": 4.2,
+        "z": 38.35
+      },
+      "size": {
+        "x": 59.0,
+        "y": 8.4,
+        "z": 1.7
+      },
+      "yaw_deg": 0.0,
+      "min_x": -28.0,
+      "max_x": 31.0,
+      "min_y": 0.0,
+      "max_y": 8.4,
+      "min_z": 37.5,
+      "max_z": 39.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_NE_LRTRamp_Outer",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ArcadeBay",
+      "center": {
+        "x": 34.237,
+        "y": 4.5,
+        "z": 32.038
+      },
+      "size": {
+        "x": 7.675,
+        "y": 9.0,
+        "z": 12.075
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.4,
+      "max_x": 38.075,
+      "min_y": 0.0,
+      "max_y": 9.0,
+      "min_z": 26.0,
+      "max_z": 38.075,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_East_BUnderpass_OuterWall",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 38.65,
+        "y": 3.4,
+        "z": 15.75
+      },
+      "size": {
+        "x": 1.7,
+        "y": 10.8,
+        "z": 20.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": 37.8,
+      "max_x": 39.5,
+      "min_y": -2.0,
+      "max_y": 8.8,
+      "min_z": 5.5,
+      "max_z": 26.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_East_BAvenida_Outer",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ArcadeBay",
+      "center": {
+        "x": 33.938,
+        "y": 4.5,
+        "z": -10.0
+      },
+      "size": {
+        "x": 8.275,
+        "y": 9.0,
+        "z": 32.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 29.8,
+      "max_x": 38.075,
+      "min_y": 0.0,
+      "max_y": 9.0,
+      "min_z": -26.0,
+      "max_z": 6.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_SW_EscoltaMid_Divider",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_BayA_4m",
+      "center": {
+        "x": -13.2,
+        "y": 4.2,
+        "z": -9.65
+      },
+      "size": {
+        "x": 10.4,
+        "y": 8.4,
+        "z": 9.7
+      },
+      "yaw_deg": 0.0,
+      "min_x": -18.4,
+      "max_x": -8.0,
+      "min_y": 0.0,
+      "max_y": 8.4,
+      "min_z": -14.5,
+      "max_z": -4.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_SE_MidAvenida_Divider",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_KarinderyaCorner",
+      "center": {
+        "x": 11.3,
+        "y": 4.3,
+        "z": -10.65
+      },
+      "size": {
+        "x": 9.0,
+        "y": 8.6,
+        "z": 7.7
+      },
+      "yaw_deg": 0.0,
+      "min_x": 6.8,
+      "max_x": 15.8,
+      "min_y": 0.0,
+      "max_y": 8.6,
+      "min_z": -14.5,
+      "max_z": -6.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_MidEscolta_EastChicaneL",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 3.0,
+        "y": 3.9,
+        "z": -12.45
+      },
+      "size": {
+        "x": 8.4,
+        "y": 7.8,
+        "z": 2.1
+      },
+      "yaw_deg": 0.0,
+      "min_x": -1.2,
+      "max_x": 7.2,
+      "min_y": 0.0,
+      "max_y": 7.8,
+      "min_z": -13.5,
+      "max_z": -11.4,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_MidEscolta_WestChicaneL",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_BayB_4m",
+      "center": {
+        "x": -3.8,
+        "y": 3.9,
+        "z": -5.9
+      },
+      "size": {
+        "x": 8.4,
+        "y": 7.8,
+        "z": 2.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -8.0,
+      "max_x": 0.4,
+      "min_y": 0.0,
+      "max_y": 7.8,
+      "min_z": -7.0,
+      "max_z": -4.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_WestMid_ImprentaArcade_Core",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_ImprentaCorner_45deg",
+      "center": {
+        "x": -10.2,
+        "y": 4.2,
+        "z": 5.6
+      },
+      "size": {
+        "x": 4.4,
+        "y": 8.4,
+        "z": 11.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -12.4,
+      "max_x": -8.0,
+      "min_y": 0.0,
+      "max_y": 8.4,
+      "min_z": 0.0,
+      "max_z": 11.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_EastMid_KarinderyaNorth_Core",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_KarinderyaCorner",
+      "center": {
+        "x": 9.8,
+        "y": 4.3,
+        "z": 5.2
+      },
+      "size": {
+        "x": 7.2,
+        "y": 8.6,
+        "z": 12.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 6.2,
+      "max_x": 13.4,
+      "min_y": 0.0,
+      "max_y": 8.6,
+      "min_z": -0.8,
+      "max_z": 11.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_EastMid_KarinderyaNorth_BChokeWall",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 15.65,
+        "y": 3.8,
+        "z": 2.9
+      },
+      "size": {
+        "x": 4.5,
+        "y": 7.6,
+        "z": 7.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": 13.4,
+      "max_x": 17.9,
+      "min_y": 0.0,
+      "max_y": 7.6,
+      "min_z": -0.8,
+      "max_z": 6.6,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_NW_Azotea_BridgeGate_Block",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_BayA_4m",
+      "center": {
+        "x": -11.3,
+        "y": 4.4,
+        "z": 24.5
+      },
+      "size": {
+        "x": 11.0,
+        "y": 8.8,
+        "z": 7.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": -16.8,
+      "max_x": -5.8,
+      "min_y": 0.0,
+      "max_y": 8.8,
+      "min_z": 21.0,
+      "max_z": 28.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_NE_Concourse_BridgeGate_Block",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ArcadeBay",
+      "center": {
+        "x": 11.4,
+        "y": 4.4,
+        "z": 24.6
+      },
+      "size": {
+        "x": 12.4,
+        "y": 8.8,
+        "z": 6.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": 5.2,
+      "max_x": 17.6,
+      "min_y": 0.0,
+      "max_y": 8.8,
+      "min_z": 21.2,
+      "max_z": 28.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_AChoke_WestJamb",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_ImprentaCorner_45deg",
+      "center": {
+        "x": -29.65,
+        "y": 3.8,
+        "z": 5.6
+      },
+      "size": {
+        "x": 4.3,
+        "y": 7.6,
+        "z": 2.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": -31.8,
+      "max_x": -27.5,
+      "min_y": 0.0,
+      "max_y": 7.6,
+      "min_z": 4.4,
+      "max_z": 6.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_AChoke_EastJamb",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_ImprentaCorner_45deg",
+      "center": {
+        "x": -20.65,
+        "y": 3.8,
+        "z": 5.6
+      },
+      "size": {
+        "x": 4.5,
+        "y": 7.6,
+        "z": 2.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": -22.9,
+      "max_x": -18.4,
+      "min_y": 0.0,
+      "max_y": 7.6,
+      "min_z": 4.4,
+      "max_z": 6.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_Imprenta_WestJamb",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_ImprentaCorner_45deg",
+      "center": {
+        "x": -18.4,
+        "y": 3.8,
+        "z": 5.2
+      },
+      "size": {
+        "x": 1.2,
+        "y": 7.6,
+        "z": 2.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": -19.0,
+      "max_x": -17.8,
+      "min_y": 0.0,
+      "max_y": 7.6,
+      "min_z": 4.2,
+      "max_z": 6.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_Imprenta_EastJamb",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_ImprentaCorner_45deg",
+      "center": {
+        "x": -13.0,
+        "y": 3.8,
+        "z": 5.2
+      },
+      "size": {
+        "x": 1.2,
+        "y": 7.6,
+        "z": 2.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": -13.6,
+      "max_x": -12.4,
+      "min_y": 0.0,
+      "max_y": 7.6,
+      "min_z": 4.2,
+      "max_z": 6.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_BridgeGate_WestJamb",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": -4.35,
+        "y": 3.8,
+        "z": 19.7
+      },
+      "size": {
+        "x": 2.9,
+        "y": 7.6,
+        "z": 2.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -5.8,
+      "max_x": -2.9,
+      "min_y": 0.0,
+      "max_y": 7.6,
+      "min_z": 18.6,
+      "max_z": 20.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_BridgeGate_EastJamb",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 3.45,
+        "y": 3.8,
+        "z": 19.7
+      },
+      "size": {
+        "x": 3.5,
+        "y": 7.6,
+        "z": 2.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": 1.7,
+      "max_x": 5.2,
+      "min_y": 0.0,
+      "max_y": 7.6,
+      "min_z": 18.6,
+      "max_z": 20.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_BChoke_EastOffsetMedian",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 26.15,
+        "y": 3.8,
+        "z": 5.5
+      },
+      "size": {
+        "x": 7.3,
+        "y": 7.6,
+        "z": 2.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": 22.5,
+      "max_x": 29.8,
+      "min_y": 0.0,
+      "max_y": 7.6,
+      "min_z": 4.4,
+      "max_z": 6.6,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_Estero_CentralVestibule",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_EsteroBridge_TwinArch",
+      "center": {
+        "x": -23.6,
+        "y": 3.98,
+        "z": 26.1
+      },
+      "size": {
+        "x": 2.8,
+        "y": 7.24,
+        "z": 2.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -25.0,
+      "max_x": -22.2,
+      "min_y": 0.36,
+      "max_y": 7.6,
+      "min_z": 25.0,
+      "max_z": 27.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_LRTRamp_WestJamb",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 20.25,
+        "y": 3.8,
+        "z": 25.4
+      },
+      "size": {
+        "x": 5.3,
+        "y": 7.6,
+        "z": 2.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 17.6,
+      "max_x": 22.9,
+      "min_y": 0.0,
+      "max_y": 7.6,
+      "min_z": 24.4,
+      "max_z": 26.4,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_LRTRamp_EastJamb",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 29.15,
+        "y": 3.8,
+        "z": 25.4
+      },
+      "size": {
+        "x": 3.3,
+        "y": 7.6,
+        "z": 2.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 27.5,
+      "max_x": 30.8,
+      "min_y": 0.0,
+      "max_y": 7.6,
+      "min_z": 24.4,
+      "max_z": 26.4,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_ACloister_NW_SmoothFill",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_BayA_4m",
+      "center": {
+        "x": -36.388,
+        "y": 3.98,
+        "z": 26.0
+      },
+      "size": {
+        "x": 3.375,
+        "y": 7.24,
+        "z": 3.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -38.075,
+      "max_x": -34.7,
+      "min_y": 0.36,
+      "max_y": 7.6,
+      "min_z": 24.4,
+      "max_z": 27.6,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_Karinderya_W_LeftJamb",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_KarinderyaCorner",
+      "center": {
+        "x": 1.6,
+        "y": 1.8,
+        "z": -1.05
+      },
+      "size": {
+        "x": 0.4,
+        "y": 3.6,
+        "z": 0.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": 1.4,
+      "max_x": 1.8,
+      "min_y": 0.0,
+      "max_y": 3.6,
+      "min_z": -1.25,
+      "max_z": -0.85,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_Karinderya_W_RightJamb",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_KarinderyaCorner",
+      "center": {
+        "x": 6.0,
+        "y": 1.8,
+        "z": -1.05
+      },
+      "size": {
+        "x": 0.4,
+        "y": 3.6,
+        "z": 0.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": 5.8,
+      "max_x": 6.2,
+      "min_y": 0.0,
+      "max_y": 3.6,
+      "min_z": -1.25,
+      "max_z": -0.85,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_Karinderya_W_SouthJamb",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_KarinderyaCorner",
+      "center": {
+        "x": 6.1,
+        "y": 2.1,
+        "z": -6.0
+      },
+      "size": {
+        "x": 0.6,
+        "y": 4.2,
+        "z": 1.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": 5.8,
+      "max_x": 6.4,
+      "min_y": 0.0,
+      "max_y": 4.2,
+      "min_z": -6.8,
+      "max_z": -5.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_Karinderya_E_SouthJamb",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 15.7,
+        "y": 2.1,
+        "z": -6.3
+      },
+      "size": {
+        "x": 0.6,
+        "y": 4.2,
+        "z": 1.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 15.4,
+      "max_x": 16.0,
+      "min_y": 0.0,
+      "max_y": 4.2,
+      "min_z": -6.8,
+      "max_z": -5.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_Karinderya_E_NorthJamb",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 15.7,
+        "y": 2.1,
+        "z": -1.1
+      },
+      "size": {
+        "x": 0.6,
+        "y": 4.2,
+        "z": 0.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": 15.4,
+      "max_x": 16.0,
+      "min_y": 0.0,
+      "max_y": 4.2,
+      "min_z": -1.4,
+      "max_z": -0.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_AAzotea_BridgePortal_SouthJamb",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Azotea_Terrace_4m",
+      "center": {
+        "x": -7.85,
+        "y": 5.7,
+        "z": 11.95
+      },
+      "size": {
+        "x": 0.3,
+        "y": 3.8,
+        "z": 1.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": -8.0,
+      "max_x": -7.7,
+      "min_y": 3.8,
+      "max_y": 7.6,
+      "min_z": 11.2,
+      "max_z": 12.7,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_AAzotea_BridgePortal_NorthJamb",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Azotea_Terrace_4m",
+      "center": {
+        "x": -7.85,
+        "y": 5.7,
+        "z": 19.05
+      },
+      "size": {
+        "x": 0.3,
+        "y": 3.8,
+        "z": 3.9
+      },
+      "yaw_deg": 0.0,
+      "min_x": -8.0,
+      "max_x": -7.7,
+      "min_y": 3.8,
+      "max_y": 7.6,
+      "min_z": 17.1,
+      "max_z": 21.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_BConcourse_BridgePortal_SouthJamb",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_Concourse_Deck_4m",
+      "center": {
+        "x": 7.95,
+        "y": 5.7,
+        "z": 11.95
+      },
+      "size": {
+        "x": 0.3,
+        "y": 3.8,
+        "z": 1.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": 7.8,
+      "max_x": 8.1,
+      "min_y": 3.8,
+      "max_y": 7.6,
+      "min_z": 11.2,
+      "max_z": 12.7,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Pier_BConcourse_BridgePortal_NorthJamb",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_Concourse_Deck_4m",
+      "center": {
+        "x": 7.95,
+        "y": 5.7,
+        "z": 19.15
+      },
+      "size": {
+        "x": 0.3,
+        "y": 3.8,
+        "z": 4.1
+      },
+      "yaw_deg": 0.0,
+      "min_x": 7.8,
+      "max_x": 8.1,
+      "min_y": 3.8,
+      "max_y": 7.6,
+      "min_z": 17.1,
+      "max_z": 21.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_BUnderpass_WestHoodWall_South",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_QuiapoUnderpass_PortalHood",
+      "center": {
+        "x": 30.65,
+        "y": 0.4,
+        "z": 10.9
+      },
+      "size": {
+        "x": 0.4,
+        "y": 4.4,
+        "z": 4.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.45,
+      "max_x": 30.85,
+      "min_y": -1.8,
+      "max_y": 2.6,
+      "min_z": 8.6,
+      "max_z": 13.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_BUnderpass_WestHoodWall_North",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_QuiapoUnderpass_PortalHood",
+      "center": {
+        "x": 30.65,
+        "y": 0.4,
+        "z": 20.5
+      },
+      "size": {
+        "x": 0.4,
+        "y": 4.4,
+        "z": 4.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.45,
+      "max_x": 30.85,
+      "min_y": -1.8,
+      "max_y": 2.6,
+      "min_z": 18.2,
+      "max_z": 22.8,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Bldg_BUnderpass_WestRetainingWall_Mid",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_QuiapoUnderpass_OpenParapet",
+      "center": {
+        "x": 30.65,
+        "y": -0.72,
+        "z": 15.7
+      },
+      "size": {
+        "x": 0.4,
+        "y": 2.16,
+        "z": 5.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.45,
+      "max_x": 30.85,
+      "min_y": -1.8,
+      "max_y": 0.36,
+      "min_z": 13.2,
+      "max_z": 18.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Chamfer_AChoke_West",
+      "era": "Colonial1896",
+      "fbx_slot": "Ochava_Chamfer_45deg",
+      "center": {
+        "x": -27.75,
+        "y": 1.9,
+        "z": 4.65
+      },
+      "size": {
+        "x": 0.7,
+        "y": 3.8,
+        "z": 0.7
+      },
+      "yaw_deg": 45.0,
+      "min_x": -28.1,
+      "max_x": -27.4,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": 4.3,
+      "max_z": 5.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Chamfer_AChoke_East",
+      "era": "Colonial1896",
+      "fbx_slot": "Ochava_Chamfer_45deg",
+      "center": {
+        "x": -22.65,
+        "y": 1.9,
+        "z": 4.65
+      },
+      "size": {
+        "x": 0.7,
+        "y": 3.8,
+        "z": 0.7
+      },
+      "yaw_deg": 45.0,
+      "min_x": -23.0,
+      "max_x": -22.3,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": 4.3,
+      "max_z": 5.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Chamfer_MidEscolta_EastL",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Ochava_Chamfer_45deg",
+      "center": {
+        "x": -0.95,
+        "y": 1.9,
+        "z": -11.65
+      },
+      "size": {
+        "x": 0.7,
+        "y": 3.8,
+        "z": 0.7
+      },
+      "yaw_deg": 45.0,
+      "min_x": -1.3,
+      "max_x": -0.6,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": -12.0,
+      "max_z": -11.3,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Chamfer_MidEscolta_WestL",
+      "era": "Colonial1896",
+      "fbx_slot": "Ochava_Chamfer_45deg",
+      "center": {
+        "x": 0.15,
+        "y": 1.9,
+        "z": -6.75
+      },
+      "size": {
+        "x": 0.7,
+        "y": 3.8,
+        "z": 0.7
+      },
+      "yaw_deg": 45.0,
+      "min_x": -0.2,
+      "max_x": 0.5,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": -7.1,
+      "max_z": -6.4,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Chamfer_BridgeGate_West",
+      "era": "TimeForkMid",
+      "fbx_slot": "Ochava_Chamfer_45deg",
+      "center": {
+        "x": -3.15,
+        "y": 1.9,
+        "z": 18.85
+      },
+      "size": {
+        "x": 0.7,
+        "y": 3.8,
+        "z": 0.7
+      },
+      "yaw_deg": 45.0,
+      "min_x": -3.5,
+      "max_x": -2.8,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": 18.5,
+      "max_z": 19.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Chamfer_BridgeGate_East",
+      "era": "TimeForkMid",
+      "fbx_slot": "Ochava_Chamfer_45deg",
+      "center": {
+        "x": 1.95,
+        "y": 1.9,
+        "z": 18.85
+      },
+      "size": {
+        "x": 0.7,
+        "y": 3.8,
+        "z": 0.7
+      },
+      "yaw_deg": 45.0,
+      "min_x": 1.6,
+      "max_x": 2.3,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": 18.5,
+      "max_z": 19.2,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Chamfer_BChoke_West",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Ochava_Chamfer_45deg",
+      "center": {
+        "x": 17.65,
+        "y": 1.9,
+        "z": 4.65
+      },
+      "size": {
+        "x": 0.7,
+        "y": 3.8,
+        "z": 0.7
+      },
+      "yaw_deg": 45.0,
+      "min_x": 17.3,
+      "max_x": 18.0,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": 4.3,
+      "max_z": 5.0,
+      "has_camera_collision_proxy": true
+    },
+    {
+      "id": "Chamfer_BChoke_East",
+      "era": "ModernLrt2026",
+      "fbx_slot": "Ochava_Chamfer_45deg",
+      "center": {
+        "x": 22.75,
+        "y": 1.9,
+        "z": 4.65
+      },
+      "size": {
+        "x": 0.7,
+        "y": 3.8,
+        "z": 0.7
+      },
+      "yaw_deg": 45.0,
+      "min_x": 22.4,
+      "max_x": 23.1,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": 4.3,
+      "max_z": 5.0,
+      "has_camera_collision_proxy": true
+    }
+  ],
+  "soffits": [
+    {
+      "id": "Soffit_MidFootbridge_Underside",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_MidFootbridge_DPWH_16m",
+      "center": {
+        "x": 0.05,
+        "y": 3.625,
+        "z": 14.9
+      },
+      "size": {
+        "x": 15.5,
+        "y": 0.35,
+        "z": 4.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -7.7,
+      "max_x": 7.8,
+      "min_y": 3.45,
+      "max_y": 3.8,
+      "min_z": 12.8,
+      "max_z": 17.0,
+      "floor_y_m": 0.0,
+      "clear_soffit_m": 3.45
+    },
+    {
+      "id": "Soffit_ACloister_Vault",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Cloister_ArchBay_4p8m",
+      "center": {
+        "x": -34.938,
+        "y": 4.41,
+        "z": 16.6
+      },
+      "size": {
+        "x": 6.275,
+        "y": 0.5,
+        "z": 15.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": -38.075,
+      "max_x": -31.8,
+      "min_y": 4.16,
+      "max_y": 4.66,
+      "min_z": 8.8,
+      "max_z": 24.4,
+      "floor_y_m": 0.36,
+      "clear_soffit_m": 3.8
+    },
+    {
+      "id": "Soffit_Zaguan_Ceiling",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Zaguan_Vault_4p5m",
+      "center": {
+        "x": -13.6,
+        "y": 4.05,
+        "z": -2.4
+      },
+      "size": {
+        "x": 11.2,
+        "y": 0.5,
+        "z": 4.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": -19.2,
+      "max_x": -8.0,
+      "min_y": 3.8,
+      "max_y": 4.3,
+      "min_z": -4.8,
+      "max_z": 0.0,
+      "floor_y_m": 0.0,
+      "clear_soffit_m": 3.8
+    },
+    {
+      "id": "Soffit_Imprenta_Ceiling",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_BahayNaBato_BayA_4m",
+      "center": {
+        "x": -15.7,
+        "y": 3.85,
+        "z": 2.7
+      },
+      "size": {
+        "x": 6.6,
+        "y": 0.5,
+        "z": 5.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": -19.0,
+      "max_x": -12.4,
+      "min_y": 3.6,
+      "max_y": 4.1,
+      "min_z": 0.0,
+      "max_z": 5.4,
+      "floor_y_m": 0.0,
+      "clear_soffit_m": 3.6
+    },
+    {
+      "id": "Soffit_Karinderya_Ceiling",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_KarinderyaCorner",
+      "center": {
+        "x": 10.9,
+        "y": 3.85,
+        "z": -3.8
+      },
+      "size": {
+        "x": 9.8,
+        "y": 0.5,
+        "z": 6.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 6.0,
+      "max_x": 15.8,
+      "min_y": 3.6,
+      "max_y": 4.1,
+      "min_z": -6.8,
+      "max_z": -0.8,
+      "floor_y_m": 0.0,
+      "clear_soffit_m": 3.6
+    },
+    {
+      "id": "Soffit_BridgeGate_Arch",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_2026_RCShopfront_ArcadeBay",
+      "center": {
+        "x": -0.3,
+        "y": 3.875,
+        "z": 19.7
+      },
+      "size": {
+        "x": 11.0,
+        "y": 0.65,
+        "z": 2.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -5.8,
+      "max_x": 5.2,
+      "min_y": 3.55,
+      "max_y": 4.2,
+      "min_z": 18.6,
+      "max_z": 20.8,
+      "floor_y_m": 0.0,
+      "clear_soffit_m": 3.55
+    },
+    {
+      "id": "Soffit_BUnderpass_NorthPortalHood",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_QuiapoUnderpass_PortalHood",
+      "center": {
+        "x": 34.125,
+        "y": 2.2,
+        "z": 20.5
+      },
+      "size": {
+        "x": 7.35,
+        "y": 0.8,
+        "z": 4.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.45,
+      "max_x": 37.8,
+      "min_y": 1.8,
+      "max_y": 2.6,
+      "min_z": 18.2,
+      "max_z": 22.8,
+      "floor_y_m": -1.8,
+      "clear_soffit_m": 3.6
+    },
+    {
+      "id": "Soffit_BUnderpass_SouthPortalHood",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_QuiapoUnderpass_PortalHood",
+      "center": {
+        "x": 34.125,
+        "y": 2.2,
+        "z": 10.9
+      },
+      "size": {
+        "x": 7.35,
+        "y": 0.8,
+        "z": 4.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.45,
+      "max_x": 37.8,
+      "min_y": 1.8,
+      "max_y": 2.6,
+      "min_z": 8.6,
+      "max_z": 13.2,
+      "floor_y_m": -1.8,
+      "clear_soffit_m": 3.6
+    },
+    {
+      "id": "Soffit_LRT1_BoxGirder_South",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_LRT1_BoxGirder_12m",
+      "center": {
+        "x": 23.8,
+        "y": 5.75,
+        "z": -6.0
+      },
+      "size": {
+        "x": 8.4,
+        "y": 1.9,
+        "z": 24.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 19.6,
+      "max_x": 28.0,
+      "min_y": 4.8,
+      "max_y": 6.7,
+      "min_z": -18.0,
+      "max_z": 6.0,
+      "floor_y_m": 0.0,
+      "clear_soffit_m": 4.8,
+      "west_skybox_strip_m": 3.6,
+      "east_skybox_strip_m": 3.8
+    },
+    {
+      "id": "Soffit_LRT1_CarriedoCanopy_North",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_CarriedoCanopy_14m",
+      "center": {
+        "x": 23.8,
+        "y": 6.13,
+        "z": 20.0
+      },
+      "size": {
+        "x": 8.4,
+        "y": 1.94,
+        "z": 28.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 19.6,
+      "max_x": 28.0,
+      "min_y": 5.16,
+      "max_y": 7.1,
+      "min_z": 6.0,
+      "max_z": 34.0,
+      "floor_y_m": 0.36,
+      "clear_soffit_m": 4.8,
+      "west_skybox_strip_m": 3.6,
+      "east_skybox_strip_m": 3.8
+    }
+  ],
+  "covers": [
+    {
+      "id": "Cover_A_Fountain_Basin_0p85m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Landmark_BaroqueFountain_A",
+      "center": {
+        "x": -24.6,
+        "y": 0.785,
+        "z": 17.5
+      },
+      "size": {
+        "x": 4.2,
+        "y": 0.85,
+        "z": 4.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -26.7,
+      "max_x": -22.5,
+      "min_y": 0.36,
+      "max_y": 1.21,
+      "min_z": 15.4,
+      "max_z": 19.6,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_A_Fountain_Spire_2p55m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Landmark_BaroqueFountain_A",
+      "center": {
+        "x": -24.6,
+        "y": 1.635,
+        "z": 17.5
+      },
+      "size": {
+        "x": 1.5,
+        "y": 2.55,
+        "z": 1.5
+      },
+      "yaw_deg": 0.0,
+      "min_x": -25.35,
+      "max_x": -23.85,
+      "min_y": 0.36,
+      "max_y": 2.91,
+      "min_z": 16.75,
+      "max_z": 18.25,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_A_NW_CargoStack_2p45m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Cover_A_CargoStack_2p45m",
+      "center": {
+        "x": -28.4,
+        "y": 1.585,
+        "z": 21.0
+      },
+      "size": {
+        "x": 2.2,
+        "y": 2.45,
+        "z": 2.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": -29.5,
+      "max_x": -27.3,
+      "min_y": 0.36,
+      "max_y": 2.81,
+      "min_z": 20.0,
+      "max_z": 22.0,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_2_medium_wallbang",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_A_SE_ColonialKiosk_2p45m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Cover_A_ColonialKiosk_2p45m",
+      "center": {
+        "x": -20.2,
+        "y": 1.585,
+        "z": 12.6
+      },
+      "size": {
+        "x": 2.4,
+        "y": 2.45,
+        "z": 2.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": -21.4,
+      "max_x": -19.0,
+      "min_y": 0.36,
+      "max_y": 2.81,
+      "min_z": 11.5,
+      "max_z": 13.7,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_2_medium_wallbang",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_ACloister_Pier_South",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Cloister_ArchBay_4p8m",
+      "center": {
+        "x": -31.8,
+        "y": 2.26,
+        "z": 11.4
+      },
+      "size": {
+        "x": 0.75,
+        "y": 3.8,
+        "z": 0.75
+      },
+      "yaw_deg": 0.0,
+      "min_x": -32.175,
+      "max_x": -31.425,
+      "min_y": 0.36,
+      "max_y": 4.16,
+      "min_z": 11.025,
+      "max_z": 11.775,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": false
+    },
+    {
+      "id": "Cover_ACloister_Pier_Mid",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Cloister_ArchBay_4p8m",
+      "center": {
+        "x": -31.8,
+        "y": 2.26,
+        "z": 16.2
+      },
+      "size": {
+        "x": 0.75,
+        "y": 3.8,
+        "z": 0.75
+      },
+      "yaw_deg": 0.0,
+      "min_x": -32.175,
+      "max_x": -31.425,
+      "min_y": 0.36,
+      "max_y": 4.16,
+      "min_z": 15.825,
+      "max_z": 16.575,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": false
+    },
+    {
+      "id": "Cover_ACloister_Pier_North",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Cloister_ArchBay_4p8m",
+      "center": {
+        "x": -31.8,
+        "y": 2.26,
+        "z": 21.0
+      },
+      "size": {
+        "x": 0.75,
+        "y": 3.8,
+        "z": 0.75
+      },
+      "yaw_deg": 0.0,
+      "min_x": -32.175,
+      "max_x": -31.425,
+      "min_y": 0.36,
+      "max_y": 4.16,
+      "min_z": 20.625,
+      "max_z": 21.375,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": false
+    },
+    {
+      "id": "Parapet_AAzotea_WestEdge_0p85m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Azotea_Terrace_4m",
+      "center": {
+        "x": -16.625,
+        "y": 4.225,
+        "z": 17.7
+      },
+      "size": {
+        "x": 0.35,
+        "y": 0.85,
+        "z": 5.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": -16.8,
+      "max_x": -16.45,
+      "min_y": 3.8,
+      "max_y": 4.65,
+      "min_z": 14.8,
+      "max_z": 20.6,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "open_spindle_top_m": 1.05,
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_AAzotea_StairShieldPier_2p45m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Azotea_Terrace_4m",
+      "center": {
+        "x": -16.625,
+        "y": 5.025,
+        "z": 15.3
+      },
+      "size": {
+        "x": 0.35,
+        "y": 2.45,
+        "z": 1.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": -16.8,
+      "max_x": -16.45,
+      "min_y": 3.8,
+      "max_y": 6.25,
+      "min_z": 14.8,
+      "max_z": 15.8,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_AAzotea_NorthUrnPier_2p45m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_Azotea_Terrace_4m",
+      "center": {
+        "x": -16.35,
+        "y": 5.025,
+        "z": 20.4
+      },
+      "size": {
+        "x": 0.9,
+        "y": 2.45,
+        "z": 0.9
+      },
+      "yaw_deg": 0.0,
+      "min_x": -16.8,
+      "max_x": -15.9,
+      "min_y": 3.8,
+      "max_y": 6.25,
+      "min_z": 19.95,
+      "max_z": 20.85,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Parapet_EsteroBridge_SouthWall_0p85m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_EsteroBridge_TwinArch",
+      "center": {
+        "x": -29.55,
+        "y": 0.785,
+        "z": 27.5
+      },
+      "size": {
+        "x": 0.5,
+        "y": 0.85,
+        "z": 2.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": -29.8,
+      "max_x": -29.3,
+      "min_y": 0.36,
+      "max_y": 1.21,
+      "min_z": 26.2,
+      "max_z": 28.8,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "open_spindle_top_m": 1.05,
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_Imprenta_Press_0p85m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Prop_ImprentaBarrels",
+      "center": {
+        "x": -13.6,
+        "y": 0.425,
+        "z": 2.4
+      },
+      "size": {
+        "x": 1.1,
+        "y": 0.85,
+        "z": 1.4
+      },
+      "yaw_deg": 45.0,
+      "min_x": -14.15,
+      "max_x": -13.05,
+      "min_y": 0.0,
+      "max_y": 0.85,
+      "min_z": 1.7,
+      "max_z": 3.1,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_2_medium_wallbang",
+      "is_solid_unroofed": false
+    },
+    {
+      "id": "Cover_Mid_OctagonalKiosk_2p55m",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_Cover_Mid_OctagonalKiosk_2p55m",
+      "center": {
+        "x": -0.2,
+        "y": 1.275,
+        "z": -0.5
+      },
+      "size": {
+        "x": 3.2,
+        "y": 2.55,
+        "z": 3.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": -1.8,
+      "max_x": 1.4,
+      "min_y": 0.0,
+      "max_y": 2.55,
+      "min_z": -2.0,
+      "max_z": 1.0,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_MidArcade_StairPrivacyScreen_2p45m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_Concourse_Stair_2p6m",
+      "center": {
+        "x": 3.025,
+        "y": 3.125,
+        "z": 9.3
+      },
+      "size": {
+        "x": 0.35,
+        "y": 6.25,
+        "z": 7.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 2.85,
+      "max_x": 3.2,
+      "min_y": 0.0,
+      "max_y": 6.25,
+      "min_z": 5.8,
+      "max_z": 12.8,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Parapet_MidFootbridge_SouthKick_West_0p85m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_MidFootbridge_DPWH_16m",
+      "center": {
+        "x": -2.25,
+        "y": 4.225,
+        "z": 12.925
+      },
+      "size": {
+        "x": 10.9,
+        "y": 0.85,
+        "z": 0.25
+      },
+      "yaw_deg": 0.0,
+      "min_x": -7.7,
+      "max_x": 3.2,
+      "min_y": 3.8,
+      "max_y": 4.65,
+      "min_z": 12.8,
+      "max_z": 13.05,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "open_spindle_top_m": 1.05,
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Parapet_MidFootbridge_SouthKick_East_0p85m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_MidFootbridge_DPWH_16m",
+      "center": {
+        "x": 6.8,
+        "y": 4.225,
+        "z": 12.925
+      },
+      "size": {
+        "x": 2.0,
+        "y": 0.85,
+        "z": 0.25
+      },
+      "yaw_deg": 0.0,
+      "min_x": 5.8,
+      "max_x": 7.8,
+      "min_y": 3.8,
+      "max_y": 4.65,
+      "min_z": 12.8,
+      "max_z": 13.05,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "open_spindle_top_m": 1.05,
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Parapet_MidFootbridge_NorthKick_0p85m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_MidFootbridge_DPWH_16m",
+      "center": {
+        "x": 0.05,
+        "y": 4.225,
+        "z": 16.875
+      },
+      "size": {
+        "x": 15.5,
+        "y": 0.85,
+        "z": 0.25
+      },
+      "yaw_deg": 0.0,
+      "min_x": -7.7,
+      "max_x": 7.8,
+      "min_y": 3.8,
+      "max_y": 4.65,
+      "min_z": 16.75,
+      "max_z": 17.0,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "open_spindle_top_m": 1.05,
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_MidFootbridge_SouthOpaque60pct_2p45m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_MidFootbridge_DPWH_16m",
+      "center": {
+        "x": -1.4,
+        "y": 5.025,
+        "z": 12.94
+      },
+      "size": {
+        "x": 9.2,
+        "y": 2.45,
+        "z": 0.28
+      },
+      "yaw_deg": 0.0,
+      "min_x": -6.0,
+      "max_x": 3.2,
+      "min_y": 3.8,
+      "max_y": 6.25,
+      "min_z": 12.8,
+      "max_z": 13.08,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_2_medium_wallbang",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_MidFootbridge_NorthOpaque60pct_2p45m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_MidFootbridge_DPWH_16m",
+      "center": {
+        "x": 0.05,
+        "y": 5.025,
+        "z": 16.86
+      },
+      "size": {
+        "x": 9.3,
+        "y": 2.45,
+        "z": 0.28
+      },
+      "yaw_deg": 0.0,
+      "min_x": -4.6,
+      "max_x": 4.7,
+      "min_y": 3.8,
+      "max_y": 6.25,
+      "min_z": 16.72,
+      "max_z": 17.0,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_2_medium_wallbang",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_MidFootbridge_CenterPillar_2p45m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_MidFootbridge_DPWH_16m",
+      "center": {
+        "x": 0.05,
+        "y": 5.025,
+        "z": 14.9
+      },
+      "size": {
+        "x": 1.3,
+        "y": 2.45,
+        "z": 1.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": -0.6,
+      "max_x": 0.7,
+      "min_y": 3.8,
+      "max_y": 6.25,
+      "min_z": 14.25,
+      "max_z": 15.55,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_BridgeGate_InnerPier_2p50m",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_2026_LRT1_HammerheadPier",
+      "center": {
+        "x": -3.4,
+        "y": 1.25,
+        "z": 23.6
+      },
+      "size": {
+        "x": 1.2,
+        "y": 2.5,
+        "z": 1.2
+      },
+      "yaw_deg": 45.0,
+      "min_x": -4.0,
+      "max_x": -2.8,
+      "min_y": 0.0,
+      "max_y": 2.5,
+      "min_z": 23.0,
+      "max_z": 24.2,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_Karinderya_CounterWest_0p85m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_KarinderyaEscaparate",
+      "center": {
+        "x": 8.7,
+        "y": 0.425,
+        "z": -1.025
+      },
+      "size": {
+        "x": 3.0,
+        "y": 0.85,
+        "z": 0.45
+      },
+      "yaw_deg": 0.0,
+      "min_x": 7.2,
+      "max_x": 10.2,
+      "min_y": 0.0,
+      "max_y": 0.85,
+      "min_z": -1.25,
+      "max_z": -0.8,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_2_medium_wallbang",
+      "is_solid_unroofed": false
+    },
+    {
+      "id": "Cover_Karinderya_CounterEast_0p85m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_KarinderyaEscaparate",
+      "center": {
+        "x": 12.9,
+        "y": 0.425,
+        "z": -1.025
+      },
+      "size": {
+        "x": 3.0,
+        "y": 0.85,
+        "z": 0.45
+      },
+      "yaw_deg": 0.0,
+      "min_x": 11.4,
+      "max_x": 14.4,
+      "min_y": 0.0,
+      "max_y": 0.85,
+      "min_z": -1.25,
+      "max_z": -0.8,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_2_medium_wallbang",
+      "is_solid_unroofed": false
+    },
+    {
+      "id": "Cover_BAvenida_LRT_Pier_4p80m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_LRT1_HammerheadPier",
+      "center": {
+        "x": 24.4,
+        "y": 2.4,
+        "z": -4.8
+      },
+      "size": {
+        "x": 1.9,
+        "y": 4.8,
+        "z": 1.9
+      },
+      "yaw_deg": 0.0,
+      "min_x": 23.45,
+      "max_x": 25.35,
+      "min_y": 0.0,
+      "max_y": 4.8,
+      "min_z": -5.75,
+      "max_z": -3.85,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": false
+    },
+    {
+      "id": "Cover_BSite_LRT_CircularPier_4p80m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_LRT1_CircularSitePier",
+      "center": {
+        "x": 23.8,
+        "y": 2.76,
+        "z": 20.6
+      },
+      "size": {
+        "x": 2.1,
+        "y": 4.8,
+        "z": 2.1
+      },
+      "yaw_deg": 0.0,
+      "min_x": 22.75,
+      "max_x": 24.85,
+      "min_y": 0.36,
+      "max_y": 5.16,
+      "min_z": 19.55,
+      "max_z": 21.65,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": false
+    },
+    {
+      "id": "Cover_BSite_TicketKiosk_Core_2p60m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Cover_B_TicketKiosk_L_2p60m",
+      "center": {
+        "x": 23.8,
+        "y": 1.66,
+        "z": 12.2
+      },
+      "size": {
+        "x": 4.0,
+        "y": 2.6,
+        "z": 1.6
+      },
+      "yaw_deg": 0.0,
+      "min_x": 21.8,
+      "max_x": 25.8,
+      "min_y": 0.36,
+      "max_y": 2.96,
+      "min_z": 11.4,
+      "max_z": 13.0,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_BSite_TicketKiosk_EastWing_2p60m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Cover_B_TicketKiosk_L_2p60m",
+      "center": {
+        "x": 25.6,
+        "y": 1.66,
+        "z": 14.1
+      },
+      "size": {
+        "x": 1.2,
+        "y": 2.6,
+        "z": 2.2
+      },
+      "yaw_deg": 0.0,
+      "min_x": 25.0,
+      "max_x": 26.2,
+      "min_y": 0.36,
+      "max_y": 2.96,
+      "min_z": 13.0,
+      "max_z": 15.2,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_2_medium_wallbang",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_BSite_TurnstileBank_0p85m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Cover_Crouch_DPWHBarrier_0p85m",
+      "center": {
+        "x": 20.7,
+        "y": 0.785,
+        "z": 12.2
+      },
+      "size": {
+        "x": 2.2,
+        "y": 0.85,
+        "z": 0.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": 19.6,
+      "max_x": 21.8,
+      "min_y": 0.36,
+      "max_y": 1.21,
+      "min_z": 11.8,
+      "max_z": 12.6,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Parapet_BConcourse_EastEdge_0p85m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_Concourse_Deck_4m",
+      "center": {
+        "x": 16.225,
+        "y": 4.225,
+        "z": 17.8
+      },
+      "size": {
+        "x": 0.35,
+        "y": 0.85,
+        "z": 6.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 16.05,
+      "max_x": 16.4,
+      "min_y": 3.8,
+      "max_y": 4.65,
+      "min_z": 14.8,
+      "max_z": 20.8,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "open_spindle_top_m": 1.05,
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_BConcourse_NorthAnchor_2p45m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_Concourse_Deck_4m",
+      "center": {
+        "x": 13.2,
+        "y": 5.025,
+        "z": 20.2
+      },
+      "size": {
+        "x": 5.2,
+        "y": 2.45,
+        "z": 0.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": 10.6,
+      "max_x": 15.8,
+      "min_y": 3.8,
+      "max_y": 6.25,
+      "min_z": 19.8,
+      "max_z": 20.6,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Parapet_BUnderpass_OpenMiddleRail_0p85m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_QuiapoUnderpass_OpenParapet",
+      "center": {
+        "x": 30.65,
+        "y": 0.785,
+        "z": 15.7
+      },
+      "size": {
+        "x": 0.4,
+        "y": 0.85,
+        "z": 5.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 30.45,
+      "max_x": 30.85,
+      "min_y": 0.36,
+      "max_y": 1.21,
+      "min_z": 13.2,
+      "max_z": 18.2,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "open_spindle_top_m": 1.05,
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_LRTRamp_TurnstileSplitter_0p85m",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Cover_Crouch_DPWHBarrier_0p85m",
+      "center": {
+        "x": 28.8,
+        "y": 0.785,
+        "z": 23.6
+      },
+      "size": {
+        "x": 1.6,
+        "y": 0.85,
+        "z": 0.8
+      },
+      "yaw_deg": 35.0,
+      "min_x": 28.0,
+      "max_x": 29.6,
+      "min_y": 0.36,
+      "max_y": 1.21,
+      "min_z": 23.2,
+      "max_z": 24.0,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_SangangDaan_ForkPlanter_0p85m",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_Cover_Crouch_Planter_0p85m",
+      "center": {
+        "x": -0.2,
+        "y": 0.425,
+        "z": -21.0
+      },
+      "size": {
+        "x": 2.2,
+        "y": 0.85,
+        "z": 1.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": -1.3,
+      "max_x": 0.9,
+      "min_y": 0.0,
+      "max_y": 0.85,
+      "min_z": -21.7,
+      "max_z": -20.3,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    },
+    {
+      "id": "Cover_CalleEscolta_Planter_0p85m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Cover_Crouch_Planter_0p85m",
+      "center": {
+        "x": -30.2,
+        "y": 0.425,
+        "z": -7.2
+      },
+      "size": {
+        "x": 1.4,
+        "y": 0.85,
+        "z": 2.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": -30.9,
+      "max_x": -29.5,
+      "min_y": 0.0,
+      "max_y": 0.85,
+      "min_z": -8.2,
+      "max_z": -6.2,
+      "cover_tier": "tier_1_crouch",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true
+    }
+  ],
+  "vehicles_and_landmarks": [
+    {
+      "id": "HeroVehicle_Tranvia_1896",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Hero_Tranvia_1896",
+      "center": {
+        "x": -25.4,
+        "y": 1.525,
+        "z": -4.6
+      },
+      "size": {
+        "x": 2.15,
+        "y": 3.05,
+        "z": 6.4
+      },
+      "yaw_deg": -11.0,
+      "min_x": -26.475,
+      "max_x": -24.325,
+      "min_y": 0.0,
+      "max_y": 3.05,
+      "min_z": -7.8,
+      "max_z": -1.4,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true,
+      "opaque_interior": true,
+      "anti_ankle_skirt": true
+    },
+    {
+      "id": "HeroVehicle_Jeepney_Sarao",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Hero_Jeepney_Sarao",
+      "center": {
+        "x": 18.6,
+        "y": 1.2,
+        "z": -7.8
+      },
+      "size": {
+        "x": 1.85,
+        "y": 2.4,
+        "z": 6.1
+      },
+      "yaw_deg": 4.0,
+      "min_x": 17.675,
+      "max_x": 19.525,
+      "min_y": 0.0,
+      "max_y": 2.4,
+      "min_z": -10.85,
+      "max_z": -4.75,
+      "cover_tier": "tier_3_full_blocker",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": true,
+      "opaque_interior": true,
+      "anti_ankle_skirt": true
+    },
+    {
+      "id": "Landmark_BinondoChurch_Facade",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Landmark_BinondoChurch_Facade",
+      "center": {
+        "x": -24.6,
+        "y": 7.61,
+        "z": 39.8
+      },
+      "size": {
+        "x": 16.5,
+        "y": 14.5,
+        "z": 6.0
+      },
+      "yaw_deg": 180.0,
+      "min_x": -32.85,
+      "max_x": -16.35,
+      "min_y": 0.36,
+      "max_y": 14.86,
+      "min_z": 36.8,
+      "max_z": 42.8,
+      "cover_tier": "landmark_backdrop",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": false
+    },
+    {
+      "id": "Landmark_BinondoBellTower_24m",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Landmark_BinondoBellTower_24m",
+      "center": {
+        "x": -15.4,
+        "y": 12.36,
+        "z": 39.2
+      },
+      "size": {
+        "x": 6.4,
+        "y": 24.0,
+        "z": 6.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": -18.6,
+      "max_x": -12.2,
+      "min_y": 0.36,
+      "max_y": 24.36,
+      "min_z": 36.0,
+      "max_z": 42.4,
+      "cover_tier": "landmark_backdrop",
+      "penetration": "tier_1_indestructible",
+      "is_solid_unroofed": false
+    },
+    {
+      "id": "Vista_ManilaBay_Skyline_V2",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_Vista_ManilaBay_Skyline_V2",
+      "center": {
+        "x": 0.0,
+        "y": 30.5,
+        "z": 0.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 65.0,
+        "z": 320.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": -160.0,
+      "max_x": 160.0,
+      "min_y": -2.0,
+      "max_y": 63.0,
+      "min_z": -160.0,
+      "max_z": 160.0,
+      "cover_tier": "vista_only",
+      "penetration": "none",
+      "is_solid_unroofed": false
+    }
+  ],
+  "buy_barriers": [
+    {
+      "id": "BuyBarrier_Green_CalleEscolta",
+      "era": "TimeForkMid",
+      "fbx_slot": "VFX_BuyBarrier_Green",
+      "center": {
+        "x": -25.1,
+        "y": 1.9,
+        "z": -14.5
+      },
+      "size": {
+        "x": 13.4,
+        "y": 3.8,
+        "z": 0.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": -31.8,
+      "max_x": -18.4,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": -14.65,
+      "max_z": -14.35,
+      "team": "Attacker",
+      "width_m": 13.4
+    },
+    {
+      "id": "BuyBarrier_Green_MidEscolta",
+      "era": "TimeForkMid",
+      "fbx_slot": "VFX_BuyBarrier_Green",
+      "center": {
+        "x": -0.6,
+        "y": 1.9,
+        "z": -14.5
+      },
+      "size": {
+        "x": 14.8,
+        "y": 3.8,
+        "z": 0.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": -8.0,
+      "max_x": 6.8,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": -14.65,
+      "max_z": -14.35,
+      "team": "Attacker",
+      "width_m": 14.8
+    },
+    {
+      "id": "BuyBarrier_Green_BAvenida",
+      "era": "TimeForkMid",
+      "fbx_slot": "VFX_BuyBarrier_Green",
+      "center": {
+        "x": 22.8,
+        "y": 1.9,
+        "z": -14.5
+      },
+      "size": {
+        "x": 14.0,
+        "y": 3.8,
+        "z": 0.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": 15.8,
+      "max_x": 29.8,
+      "min_y": 0.0,
+      "max_y": 3.8,
+      "min_z": -14.65,
+      "max_z": -14.35,
+      "team": "Attacker",
+      "width_m": 14.0
+    },
+    {
+      "id": "BuyBarrier_Red_AChoke",
+      "era": "Colonial1896",
+      "fbx_slot": "VFX_BuyBarrier_Red",
+      "center": {
+        "x": -25.2,
+        "y": 2.26,
+        "z": 5.8
+      },
+      "size": {
+        "x": 4.6,
+        "y": 3.8,
+        "z": 0.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": -27.5,
+      "max_x": -22.9,
+      "min_y": 0.36,
+      "max_y": 4.16,
+      "min_z": 5.65,
+      "max_z": 5.95,
+      "team": "Defender",
+      "width_m": 4.6
+    },
+    {
+      "id": "BuyBarrier_Red_Imprenta",
+      "era": "Colonial1896",
+      "fbx_slot": "VFX_BuyBarrier_Red",
+      "center": {
+        "x": -15.7,
+        "y": 2.26,
+        "z": 5.6
+      },
+      "size": {
+        "x": 4.2,
+        "y": 3.8,
+        "z": 0.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": -17.8,
+      "max_x": -13.6,
+      "min_y": 0.36,
+      "max_y": 4.16,
+      "min_z": 5.45,
+      "max_z": 5.75,
+      "team": "Defender",
+      "width_m": 4.2
+    },
+    {
+      "id": "BuyBarrier_Red_AAzotea",
+      "era": "Colonial1896",
+      "fbx_slot": "VFX_BuyBarrier_Red",
+      "center": {
+        "x": -10.8,
+        "y": 5.7,
+        "z": 16.1
+      },
+      "size": {
+        "x": 0.3,
+        "y": 3.8,
+        "z": 9.8
+      },
+      "yaw_deg": 0.0,
+      "min_x": -10.95,
+      "max_x": -10.65,
+      "min_y": 3.8,
+      "max_y": 7.6,
+      "min_z": 11.2,
+      "max_z": 21.0,
+      "team": "Defender",
+      "width_m": 9.8,
+      "pullback_from_bridge_m": 3.1
+    },
+    {
+      "id": "BuyBarrier_Red_BridgeGate",
+      "era": "TimeForkMid",
+      "fbx_slot": "VFX_BuyBarrier_Red",
+      "center": {
+        "x": -0.6,
+        "y": 1.775,
+        "z": 19.7
+      },
+      "size": {
+        "x": 4.6,
+        "y": 3.55,
+        "z": 0.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": -2.9,
+      "max_x": 1.7,
+      "min_y": 0.0,
+      "max_y": 3.55,
+      "min_z": 19.55,
+      "max_z": 19.85,
+      "team": "Defender",
+      "width_m": 4.6
+    },
+    {
+      "id": "BuyBarrier_Red_BConcourse",
+      "era": "ModernLrt2026",
+      "fbx_slot": "VFX_BuyBarrier_Red",
+      "center": {
+        "x": 10.9,
+        "y": 5.7,
+        "z": 16.2
+      },
+      "size": {
+        "x": 0.3,
+        "y": 3.8,
+        "z": 10.0
+      },
+      "yaw_deg": 0.0,
+      "min_x": 10.75,
+      "max_x": 11.05,
+      "min_y": 3.8,
+      "max_y": 7.6,
+      "min_z": 11.2,
+      "max_z": 21.2,
+      "team": "Defender",
+      "width_m": 10.0,
+      "pullback_from_bridge_m": 3.1
+    },
+    {
+      "id": "BuyBarrier_Red_BChoke",
+      "era": "ModernLrt2026",
+      "fbx_slot": "VFX_BuyBarrier_Red",
+      "center": {
+        "x": 20.2,
+        "y": 2.26,
+        "z": 5.6
+      },
+      "size": {
+        "x": 4.6,
+        "y": 3.8,
+        "z": 0.3
+      },
+      "yaw_deg": 0.0,
+      "min_x": 17.9,
+      "max_x": 22.5,
+      "min_y": 0.36,
+      "max_y": 4.16,
+      "min_z": 5.45,
+      "max_z": 5.75,
+      "team": "Defender",
+      "width_m": 4.6
+    }
+  ],
+  "destructibles": [
+    {
+      "id": "Shutter_Imprenta_North",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_ImprentaShutter_4p2m",
+      "center": {
+        "x": -15.7,
+        "y": 1.6,
+        "z": 4.8
+      },
+      "size": {
+        "x": 4.2,
+        "y": 3.2,
+        "z": 0.28
+      },
+      "yaw_deg": 0.0,
+      "min_x": -17.8,
+      "max_x": -13.6,
+      "min_y": 0.0,
+      "max_y": 3.2,
+      "min_z": 4.66,
+      "max_z": 4.94,
+      "width_m": 4.2,
+      "max_hp": 400.0,
+      "intact_penetration_mult": 0.55,
+      "shatter_audio_radius_m": 55.0,
+      "material_kind": "hardwood_tablero"
+    },
+    {
+      "id": "Shutter_Karinderya_West",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 3.8,
+        "y": 1.6,
+        "z": -1.05
+      },
+      "size": {
+        "x": 4.0,
+        "y": 3.2,
+        "z": 0.28
+      },
+      "yaw_deg": 0.0,
+      "min_x": 1.8,
+      "max_x": 5.8,
+      "min_y": 0.0,
+      "max_y": 3.2,
+      "min_z": -1.19,
+      "max_z": -0.91,
+      "width_m": 4.0,
+      "max_hp": 400.0,
+      "intact_penetration_mult": 0.55,
+      "shatter_audio_radius_m": 55.0,
+      "material_kind": "steel_rolap"
+    },
+    {
+      "id": "Shutter_Karinderya_East",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_2026_RCShopfront_ClosedRolap",
+      "center": {
+        "x": 15.8,
+        "y": 1.6,
+        "z": -3.6
+      },
+      "size": {
+        "x": 0.28,
+        "y": 3.2,
+        "z": 4.4
+      },
+      "yaw_deg": 0.0,
+      "min_x": 15.66,
+      "max_x": 15.94,
+      "min_y": 0.0,
+      "max_y": 3.2,
+      "min_z": -5.8,
+      "max_z": -1.4,
+      "width_m": 4.4,
+      "max_hp": 400.0,
+      "intact_penetration_mult": 0.55,
+      "shatter_audio_radius_m": 55.0,
+      "material_kind": "steel_rolap"
+    }
+  ],
+  "chokes": [
+    {
+      "id": "Choke_CalleEscolta_A",
+      "clear_width_m": 4.6,
+      "center": {
+        "x": -25.2,
+        "y": 0.0,
+        "z": 5.6
+      },
+      "type": "primary_choke"
+    },
+    {
+      "id": "Choke_Estero_WestArch",
+      "clear_width_m": 4.2,
+      "center": {
+        "x": -27.1,
+        "y": 0.36,
+        "z": 26.1
+      },
+      "type": "twin_retake_arch"
+    },
+    {
+      "id": "Choke_Estero_EastArch",
+      "clear_width_m": 4.2,
+      "center": {
+        "x": -20.1,
+        "y": 0.36,
+        "z": 26.1
+      },
+      "type": "twin_retake_arch"
+    },
+    {
+      "id": "Choke_MidEscolta_SChicane",
+      "clear_width_m": 4.4,
+      "center": {
+        "x": -0.4,
+        "y": 0.0,
+        "z": -9.2
+      },
+      "type": "primary_choke"
+    },
+    {
+      "id": "Choke_Zaguan",
+      "clear_width_m": 4.5,
+      "center": {
+        "x": -13.6,
+        "y": 0.0,
+        "z": -2.4
+      },
+      "type": "primary_choke"
+    },
+    {
+      "id": "Choke_BridgeGate",
+      "clear_width_m": 4.6,
+      "center": {
+        "x": -0.6,
+        "y": 0.0,
+        "z": 19.7
+      },
+      "type": "primary_choke"
+    },
+    {
+      "id": "Choke_AAzotea_BridgeArch",
+      "clear_width_m": 4.4,
+      "center": {
+        "x": -7.7,
+        "y": 3.8,
+        "z": 14.9
+      },
+      "type": "primary_choke"
+    },
+    {
+      "id": "Choke_BConcourse_BridgePortal",
+      "clear_width_m": 4.4,
+      "center": {
+        "x": 7.8,
+        "y": 3.8,
+        "z": 14.9
+      },
+      "type": "primary_choke"
+    },
+    {
+      "id": "Choke_BAvenida_B_OffsetWest",
+      "clear_width_m": 4.6,
+      "center": {
+        "x": 20.2,
+        "y": 0.0,
+        "z": 5.5
+      },
+      "type": "primary_choke",
+      "west_offset_m": -1.8
+    },
+    {
+      "id": "Choke_LRTRamp",
+      "clear_width_m": 4.6,
+      "center": {
+        "x": 25.2,
+        "y": 0.36,
+        "z": 25.4
+      },
+      "type": "primary_choke"
+    }
+  ],
+  "spike_sites": [
+    {
+      "site_id": "A",
+      "display_name": "A Site \u00b7 1896 Plaza",
+      "era": "Colonial1896",
+      "center": {
+        "x": -24.65,
+        "y": 0.36,
+        "z": 17.5
+      },
+      "size": {
+        "x": 14.3,
+        "y": 3.5,
+        "z": 16.8
+      },
+      "min_x": -31.8,
+      "max_x": -17.5,
+      "min_z": 9.1,
+      "max_z": 25.9,
+      "elevation_m": 0.36,
+      "plant_pockets": [
+        {
+          "kind": "Safe",
+          "position": {
+            "x": -26.9,
+            "y": 0.36,
+            "z": 16.6
+          },
+          "radius_m": 1.6,
+          "note": "West/SW of 2.55m Fountain spire (safe to plant = safe to defuse)"
+        },
+        {
+          "kind": "Default",
+          "position": {
+            "x": -29.8,
+            "y": 0.36,
+            "z": 21.2
+          },
+          "radius_m": 1.6,
+          "note": "NW of 2.45m wallbangable Cargo Stack (safe from A Azotea)"
+        },
+        {
+          "kind": "Open",
+          "position": {
+            "x": -24.6,
+            "y": 0.36,
+            "z": 13.0
+          },
+          "radius_m": 1.8,
+          "note": "South-Center plaza on Tranvia apron (visible from Escolta, Imprenta & Azotea)"
+        }
+      ]
+    },
+    {
+      "site_id": "B",
+      "display_name": "B Site \u00b7 LRT Carriedo",
+      "era": "ModernLrt2026",
+      "center": {
+        "x": 24.3,
+        "y": 0.36,
+        "z": 15.6
+      },
+      "size": {
+        "x": 12.7,
+        "y": 3.5,
+        "z": 14.3
+      },
+      "min_x": 17.95,
+      "max_x": 30.65,
+      "min_z": 8.45,
+      "max_z": 22.75,
+      "elevation_m": 0.36,
+      "plant_pockets": [
+        {
+          "kind": "Safe",
+          "position": {
+            "x": 23.8,
+            "y": 0.36,
+            "z": 14.0
+          },
+          "radius_m": 1.5,
+          "note": "North L-pocket of 2.60m Ticket Kiosk (Sunset 9.08 anti-spam safe)"
+        },
+        {
+          "kind": "Default",
+          "position": {
+            "x": 22.1,
+            "y": 0.36,
+            "z": 20.6
+          },
+          "radius_m": 1.6,
+          "note": "West face of indestructible LRT-1 Circular Pier (flushable from B Concourse)"
+        },
+        {
+          "kind": "Open",
+          "position": {
+            "x": 28.0,
+            "y": 0.36,
+            "z": 14.6
+          },
+          "radius_m": 1.7,
+          "note": "SE plaza rim between Ticket Kiosk & B Underpass open rail"
+        }
+      ]
+    }
+  ],
+  "spawns": [
+    {
+      "id": "Spawn_ATK_0",
+      "team": "Attacker",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -32.0
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Spawn_ATK_1",
+      "team": "Attacker",
+      "position": {
+        "x": -5.0,
+        "y": 0.0,
+        "z": -31.5
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Spawn_ATK_2",
+      "team": "Attacker",
+      "position": {
+        "x": 5.0,
+        "y": 0.0,
+        "z": -31.5
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Spawn_ATK_3",
+      "team": "Attacker",
+      "position": {
+        "x": -9.5,
+        "y": 0.0,
+        "z": -30.5
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Spawn_ATK_4",
+      "team": "Attacker",
+      "position": {
+        "x": 9.5,
+        "y": 0.0,
+        "z": -30.5
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Spawn_DEF_0",
+      "team": "Defender",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 33.0
+      },
+      "yaw_deg": 180.0
+    },
+    {
+      "id": "Spawn_DEF_1",
+      "team": "Defender",
+      "position": {
+        "x": -6.0,
+        "y": 0.0,
+        "z": 33.0
+      },
+      "yaw_deg": 180.0
+    },
+    {
+      "id": "Spawn_DEF_2",
+      "team": "Defender",
+      "position": {
+        "x": 6.0,
+        "y": 0.0,
+        "z": 33.0
+      },
+      "yaw_deg": 180.0
+    },
+    {
+      "id": "Spawn_DEF_3",
+      "team": "Defender",
+      "position": {
+        "x": -12.0,
+        "y": 0.0,
+        "z": 32.5
+      },
+      "yaw_deg": 180.0
+    },
+    {
+      "id": "Spawn_DEF_4",
+      "team": "Defender",
+      "position": {
+        "x": 12.0,
+        "y": 0.0,
+        "z": 32.5
+      },
+      "yaw_deg": 180.0
+    }
+  ],
+  "prop_anchors": [
+    {
+      "id": "Track_Tranvia_01",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_TranviaTrack_AsphaltSeam",
+      "position": {
+        "x": -22.8,
+        "y": 0.0,
+        "z": -16.0
+      },
+      "yaw_deg": -14.0
+    },
+    {
+      "id": "Track_Tranvia_02",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_TranviaTrack_Straight4m",
+      "position": {
+        "x": -24.2,
+        "y": 0.0,
+        "z": -10.0
+      },
+      "yaw_deg": -12.0
+    },
+    {
+      "id": "Track_Tranvia_03",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_TranviaTrack_Straight4m",
+      "position": {
+        "x": -25.4,
+        "y": 0.0,
+        "z": -4.0
+      },
+      "yaw_deg": -11.0
+    },
+    {
+      "id": "Track_Tranvia_04",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_TranviaTrack_Curve15",
+      "position": {
+        "x": -25.8,
+        "y": 0.0,
+        "z": 2.0
+      },
+      "yaw_deg": -5.0
+    },
+    {
+      "id": "Track_Tranvia_05",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_1896_TranviaTrack_Straight4m",
+      "position": {
+        "x": -25.2,
+        "y": 0.36,
+        "z": 9.0
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Pole_Meralco_SangangDaan_E",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_MeralcoPole_10m",
+      "position": {
+        "x": 14.8,
+        "y": 0.0,
+        "z": -16.8
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Pole_Meralco_BAvenida_S",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_MeralcoPole_10m",
+      "position": {
+        "x": 29.0,
+        "y": 0.0,
+        "z": -11.5
+      },
+      "yaw_deg": 180.0
+    },
+    {
+      "id": "Pole_Meralco_BAvenida_N",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_MeralcoPole_10m",
+      "position": {
+        "x": 29.0,
+        "y": 0.0,
+        "z": 2.0
+      },
+      "yaw_deg": 180.0
+    },
+    {
+      "id": "Pole_Meralco_MidArcade_SE",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_MeralcoPole_10m",
+      "position": {
+        "x": 5.6,
+        "y": 0.0,
+        "z": -5.2
+      },
+      "yaw_deg": 90.0
+    },
+    {
+      "id": "CableSpan_Meralco_BAvenida_01",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_MeralcoCableSpan_12m",
+      "position": {
+        "x": 22.0,
+        "y": 5.2,
+        "z": -14.0
+      },
+      "yaw_deg": 65.0,
+      "min_sag_y_m": 4.4
+    },
+    {
+      "id": "CableSpan_Meralco_BAvenida_02",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_MeralcoCableSpan_12m",
+      "position": {
+        "x": 29.0,
+        "y": 5.4,
+        "z": -4.8
+      },
+      "yaw_deg": 0.0,
+      "min_sag_y_m": 4.5
+    },
+    {
+      "id": "CableSpan_Meralco_MidSeam",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_Prop_MeralcoCableSpan_12m",
+      "position": {
+        "x": 10.2,
+        "y": 5.2,
+        "z": -11.0
+      },
+      "yaw_deg": 38.0,
+      "min_sag_y_m": 4.3
+    },
+    {
+      "id": "Lamp_1896_Escolta_S",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Prop_HeritageLamp_1896",
+      "position": {
+        "x": -19.0,
+        "y": 0.0,
+        "z": -11.0
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Lamp_1896_ASite_NE",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Prop_HeritageLamp_1896",
+      "position": {
+        "x": -18.2,
+        "y": 0.36,
+        "z": 23.8
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Farol_ACloister_01",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Prop_CapizFarol_Hanging",
+      "position": {
+        "x": -34.5,
+        "y": 3.1,
+        "z": 13.8
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Farol_ACloister_02",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Prop_CapizFarol_Hanging",
+      "position": {
+        "x": -34.5,
+        "y": 3.1,
+        "z": 18.6
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Prop_Trapal_SangangDaan",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_Prop_TrapalCanopy_Blue",
+      "position": {
+        "x": 12.5,
+        "y": 2.75,
+        "z": -24.0
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Prop_WindowAC_Karinderya",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_WindowAC_Caged",
+      "position": {
+        "x": 15.5,
+        "y": 3.1,
+        "z": -8.5
+      },
+      "yaw_deg": 90.0
+    },
+    {
+      "id": "Prop_Monobloc_Spawn",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_MonoblocStack",
+      "position": {
+        "x": 17.5,
+        "y": 0.0,
+        "z": -25.0
+      },
+      "yaw_deg": 20.0
+    },
+    {
+      "id": "Prop_SodaCrates_Karinderya",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_SodaCrateStack",
+      "position": {
+        "x": 14.5,
+        "y": 0.0,
+        "z": -6.2
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Prop_SignBoard_Imprenta",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Prop_SignBoard_3D_Kit",
+      "position": {
+        "x": -15.7,
+        "y": 3.55,
+        "z": 4.4
+      },
+      "yaw_deg": 180.0
+    },
+    {
+      "id": "Prop_SignBoard_Karinderya",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_SignBoard_3D_Kit",
+      "position": {
+        "x": 10.8,
+        "y": 3.55,
+        "z": -0.6
+      },
+      "yaw_deg": 180.0
+    },
+    {
+      "id": "Prop_SignBoard_QuiapoUnderpass_S",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_SignBoard_3D_Kit",
+      "position": {
+        "x": 34.3,
+        "y": 2.2,
+        "z": 8.6
+      },
+      "yaw_deg": 180.0
+    },
+    {
+      "id": "Prop_SignBoard_QuiapoUnderpass_N",
+      "era": "ModernLrt2026",
+      "fbx_slot": "SM_Prop_SignBoard_3D_Kit",
+      "position": {
+        "x": 34.3,
+        "y": 2.2,
+        "z": 22.8
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Foliage_Mango_EsteroNW",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Foliage_ManilaMango_V2",
+      "position": {
+        "x": -33.5,
+        "y": 0.36,
+        "z": 29.8
+      },
+      "yaw_deg": 15.0
+    },
+    {
+      "id": "Foliage_Bougainvillea_AAzotea",
+      "era": "Colonial1896",
+      "fbx_slot": "SM_Foliage_BougainvilleaPaso_V2",
+      "position": {
+        "x": -15.8,
+        "y": 3.8,
+        "z": 20.4
+      },
+      "yaw_deg": 0.0
+    },
+    {
+      "id": "Foliage_Palm_DefenderSpawn",
+      "era": "TimeForkMid",
+      "fbx_slot": "SM_Foliage_PalmCluster_V2",
+      "position": {
+        "x": -10.5,
+        "y": 0.0,
+        "z": 36.2
+      },
+      "yaw_deg": 30.0
+    }
+  ],
+  "verification_routes": [
+    {
+      "id": "ATK_Main_A_Choke",
+      "description": "ATK A-Barrier -> Calle Escolta A Choke (around angled Tranvia)",
+      "mode": "rifle",
+      "speed_mps": 5.2,
+      "target_distance_m": 20.6,
+      "target_time_s": 4.0,
+      "tolerance_s": 0.35,
+      "waypoints": [
+        {
+          "x": -23.4,
+          "y": 0.0,
+          "z": -14.5
+        },
+        {
+          "x": -22.4,
+          "y": 0.0,
+          "z": -5.0
+        },
+        {
+          "x": -25.2,
+          "y": 0.0,
+          "z": 5.65
+        }
+      ],
+      "measured_distance_m": 20.56,
+      "measured_time_s": 3.95
+    },
+    {
+      "id": "ATK_Main_B_Choke",
+      "description": "ATK B-Barrier -> B Avenida B Choke (shifted -1.8m W around Jeepney)",
+      "mode": "rifle",
+      "speed_mps": 5.2,
+      "target_distance_m": 20.1,
+      "target_time_s": 3.9,
+      "tolerance_s": 0.35,
+      "waypoints": [
+        {
+          "x": 21.2,
+          "y": 0.0,
+          "z": -14.5
+        },
+        {
+          "x": 21.2,
+          "y": 0.0,
+          "z": -4.5
+        },
+        {
+          "x": 20.2,
+          "y": 0.0,
+          "z": 5.55
+        }
+      ],
+      "measured_distance_m": 20.1,
+      "measured_time_s": 3.87
+    },
+    {
+      "id": "ATK_Mid_Contest",
+      "description": "ATK Mid-Barrier -> Mid Escolta 4.4m S-Chicane -> Mid Arcade Center Kiosk",
+      "mode": "rifle",
+      "speed_mps": 5.2,
+      "target_distance_m": 16.0,
+      "target_time_s": 3.1,
+      "tolerance_s": 0.3,
+      "waypoints": [
+        {
+          "x": -3.2,
+          "y": 0.0,
+          "z": -14.5
+        },
+        {
+          "x": -3.6,
+          "y": 0.0,
+          "z": -11.2
+        },
+        {
+          "x": 2.2,
+          "y": 0.0,
+          "z": -7.2
+        },
+        {
+          "x": 0.4,
+          "y": 0.0,
+          "z": -2.0
+        }
+      ],
+      "measured_distance_m": 15.87,
+      "measured_time_s": 3.05
+    },
+    {
+      "id": "DEF_Mid_Contest",
+      "description": "DEF Bridge Gate Red Barrier -> Mid Arcade Center Kiosk (north face)",
+      "mode": "rifle",
+      "speed_mps": 5.2,
+      "target_distance_m": 16.5,
+      "target_time_s": 3.2,
+      "tolerance_s": 0.3,
+      "waypoints": [
+        {
+          "x": -0.6,
+          "y": 0.0,
+          "z": 19.7
+        },
+        {
+          "x": -0.6,
+          "y": 0.0,
+          "z": 11.0
+        },
+        {
+          "x": -0.2,
+          "y": 0.0,
+          "z": 3.2
+        }
+      ],
+      "measured_distance_m": 16.51,
+      "measured_time_s": 3.18
+    },
+    {
+      "id": "DEF_CT_Safe_A_to_B",
+      "description": "DEF Site A Center -> Estero Bridge -> Defender Spawn -> LRT Ramp -> Site B Center",
+      "mode": "melee",
+      "speed_mps": 6.4,
+      "target_distance_m": 82.2,
+      "target_time_s": 12.8,
+      "tolerance_s": 0.65,
+      "waypoints": [
+        {
+          "x": -24.65,
+          "y": 0.36,
+          "z": 17.5
+        },
+        {
+          "x": -27.1,
+          "y": 0.36,
+          "z": 26.5
+        },
+        {
+          "x": -25.0,
+          "y": 0.0,
+          "z": 32.2
+        },
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 32.2
+        },
+        {
+          "x": 25.2,
+          "y": 0.0,
+          "z": 32.2
+        },
+        {
+          "x": 25.2,
+          "y": 0.36,
+          "z": 25.4
+        },
+        {
+          "x": 24.3,
+          "y": 0.36,
+          "z": 15.6
+        }
+      ],
+      "measured_distance_m": 82.24,
+      "measured_time_s": 12.85
+    },
+    {
+      "id": "DEF_Mid_Fast_A_to_B_Footbridge",
+      "description": "DEF Site A Center -> A Azotea Stair -> Mid Footbridge (30m metal audio!) -> B Concourse Drop -> Site B Center",
+      "mode": "melee",
+      "speed_mps": 6.4,
+      "target_distance_m": 58.8,
+      "target_time_s": 9.2,
+      "tolerance_s": 0.55,
+      "waypoints": [
+        {
+          "x": -24.65,
+          "y": 0.36,
+          "z": 17.5
+        },
+        {
+          "x": -15.05,
+          "y": 0.36,
+          "z": 8.6
+        },
+        {
+          "x": -15.05,
+          "y": 3.8,
+          "z": 14.8
+        },
+        {
+          "x": -7.7,
+          "y": 3.8,
+          "z": 15.0
+        },
+        {
+          "x": 7.8,
+          "y": 3.8,
+          "z": 15.0
+        },
+        {
+          "x": 16.2,
+          "y": 3.8,
+          "z": 15.0
+        },
+        {
+          "x": 24.3,
+          "y": 0.36,
+          "z": 15.6
+        }
+      ],
+      "measured_distance_m": 58.67,
+      "measured_time_s": 9.17
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_BRANCH_Water_Estero_V3
+  m_Shader: {fileID: 4800000, guid: 089646352a6711e44a2dddd4077e1d8e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _USE_CUSTOM_CUBEMAP
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _SkyCubemap:
+        m_Texture: {fileID: 8900000, guid: 4644cbcab49166d43b66e6364da894ec, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AOFloor: 0.42
+    - _DomainWarpAmp: 1.45
+    - _FoamScale: 3.2
+    - _FoamStrength: 0.24
+    - _FresnelBias: 0.05
+    - _FresnelPower: 3.8
+    - _MaxReflectBlend: 0.46
+    - _ReflectStrength: 0.7
+    - _RippleScaleA: 1.85
+    - _RippleScaleB: 3.15
+    - _RippleStrength: 0.26
+    - _ShadowFloorStrength: 0.28
+    - _SunSpecIntensity: 1.05
+    - _UseCustomCubemap: 1
+    - _WaterRoughness: 0.08
+    m_Colors:
+    - _DeepColor: {r: 0.047, g: 0.196, b: 0.302, a: 1}
+    - _FoamColor: {r: 0.9, g: 0.92, b: 0.94, a: 1}
+    - _HorizonSheenColor: {r: 0.55, g: 0.68, b: 0.84, a: 1}
+    - _RippleSpeedA: {r: 0.28, g: 0.19, b: 0, a: 0}
+    - _RippleSpeedB: {r: -0.21, g: 0.31, b: 0, a: 0}
+    - _ShadowFloorColor: {r: 0.29399997, g: 0.34899998, b: 0.58, a: 1}
+    - _ShallowColor: {r: 0.106, g: 0.325, b: 0.416, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

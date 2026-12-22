@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_BRANCH_Tile_Teja_V3_LMQueue0
+  m_Shader: {fileID: 4800000, guid: c2a3616153532644fadac471e74bbc0c, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _NORMALMAP
+  - _ORMMAP
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 1975
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 44cf07d307cfeca4495f5c0ec1a59799, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 2800000, guid: 81b15b407efb3d640bc01f52cafc5cd4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ORMMap:
+        m_Texture: {fileID: 2800000, guid: c924e2cf20ce8204ba1a7b49343563f5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PeelBumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PeelMap:
+        m_Texture: {fileID: 2800000, guid: 12c07d08575c22d4d8a3e58ea8071bd8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AOFloor: 0.46
+    - _AlphaClip: 0
+    - _AntiTileDual: 0
+    - _AntiTileStrip: 0
+    - _BumpScale: 0.36
+    - _CavityStrength: 0
+    - _Cutoff: 0.5
+    - _DielectricMinRoughness: 0.84
+    - _EdgeLift: 0
+    - _EnvSpecIntensity: 0.16
+    - _EventPulseIntensity: 0.55
+    - _GrimeStrength: 0.45
+    - _GroundValueScale: 1
+    - _MacroHueStrength: 0.015
+    - _MacroNoiseScale: 0.16
+    - _MacroNoiseStrength: 0
+    - _MacroRoughnessStrength: 0.03
+    - _MacroWashStrength: 0.05
+    - _Metallic: 0
+    - _NormalFadeRange: 28
+    - _NormalFadeStart: 24
+    - _NormalFarFloor: 0.68
+    - _PeelLipStrength: 0
+    - _PeelRoughness: 0.88
+    - _PeelStrength: 0.9
+    - _PuddleStrength: 0
+    - _ReceiveShadowsOff: 0
+    - _ShadowFloorStrength: 0.18
+    - _Smoothness: 0.22
+    - _SoilBaseCoverage: 0
+    - _SpecIntensity: 0.14
+    - _StripCellJitter: 0.035
+    - _StripMirrorU: 1
+    - _TintStrength: 0.24
+    - _UseLayerBlend: 0
+    - _UseNormalMap: 1
+    - _UseOrmMap: 1
+    - _VerticalGradStrength: 0.04
+    - _VistaHazeStrength: 0.14
+    - _WorldTileScale: 0.5
+    - _WorldUvGround: 0
+    - _WorldUvWall: 0
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _CavityTintColor: {r: 0.56, g: 0.58, b: 0.72, a: 1}
+    - _EdgeColor: {r: 1, g: 0.91, b: 0.8, a: 1}
+    - _EventPulseColor: {r: 1, g: 0.675, b: 0.294, a: 1}
+    - _GrimeColor: {r: 0.27999997, g: 0.28999996, b: 0.25999996, a: 1}
+    - _PeelLipColor: {r: 0.627451, g: 0.6039216, b: 0.4862745, a: 1}
+    - _PeelTint: {r: 1, g: 1, b: 1, a: 1}
+    - _ShadowFloorColor: {r: 0.29, g: 0.42, b: 0.62, a: 1}
+    - _StripCellTiles: {r: 1, g: 0.5, b: 0, a: 0}
+    - _ZoneTintColor: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

@@ -1,0 +1,883 @@
+{
+    "m_ObjectHideFlags": 0,
+    "m_CorrespondingSourceObject": {
+        "instanceID": 0
+    },
+    "m_PrefabInstance": {
+        "instanceID": 0
+    },
+    "m_PrefabAsset": {
+        "instanceID": 0
+    },
+    "m_Name": "",
+    "serializedVersion": "2",
+    "m_Version": 0,
+    "m_DeviceRenderer": 18,
+    "m_RuntimePlatform": 7,
+    "m_QualityLevelName": "Android_Med",
+    "m_VariantInfoMap": [
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "038879db1756b9ee73106216b7a02adb"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "933532a4fcc9baf4fa0491de14d08ed7",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Lit",
+                "shaderAssetGUID": "933532a4fcc9baf4fa0491de14d08ed7",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _REFLECTION_PROBE_ATLAS _REFLECTION_PROBE_BLENDING _REFLECTION_PROBE_BOX_PROJECTION",
+                "subShaderIndex": 0,
+                "passIndex": 6,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "025cb46cf814c599faa8ddfdafce84f4"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP",
+                "subShaderIndex": 0,
+                "passIndex": 2,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "9fac4d9eeddee02a2d10bdccc66a75b0"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "c2a3616153532644fadac471e74bbc0c",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Env/StylizedLit",
+                "shaderAssetGUID": "c2a3616153532644fadac471e74bbc0c",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP _ORMMAP _WORLD_UV_WALL",
+                "subShaderIndex": 0,
+                "passIndex": 0,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "d69c0b34fd69b12895deee54a705ce57"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "933532a4fcc9baf4fa0491de14d08ed7",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Lit",
+                "shaderAssetGUID": "933532a4fcc9baf4fa0491de14d08ed7",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _REFLECTION_PROBE_ATLAS _REFLECTION_PROBE_BLENDING _REFLECTION_PROBE_BOX_PROJECTION",
+                "subShaderIndex": 0,
+                "passIndex": 4,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "14354ca972ca18e3106cbe871f8c34a0"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "650dd9526735d5b46b79224bc6e94025",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Unlit",
+                "shaderAssetGUID": "650dd9526735d5b46b79224bc6e94025",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "SHADOWS_SHADOWMASK _SURFACE_TYPE_TRANSPARENT",
+                "subShaderIndex": 0,
+                "passIndex": 1,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "4285ee4c4cc1d92a3314a2635c3455be"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "933532a4fcc9baf4fa0491de14d08ed7",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Lit",
+                "shaderAssetGUID": "933532a4fcc9baf4fa0491de14d08ed7",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _REFLECTION_PROBE_ATLAS _REFLECTION_PROBE_BLENDING _REFLECTION_PROBE_BOX_PROJECTION",
+                "subShaderIndex": 0,
+                "passIndex": 0,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "7641eec81032297533991c6dfe85379e"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP",
+                "subShaderIndex": 0,
+                "passIndex": 0,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "952d038a306f426bb80a44b00a6b853e"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _HERO_LOCAL_FADE _MAIN_LIGHT_SHADOWS _NORMALMAP",
+                "subShaderIndex": 0,
+                "passIndex": 3,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "c3596a5f82dc6f2291ce0704e871ae33"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "933532a4fcc9baf4fa0491de14d08ed7",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Lit",
+                "shaderAssetGUID": "933532a4fcc9baf4fa0491de14d08ed7",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _REFLECTION_PROBE_ATLAS _REFLECTION_PROBE_BLENDING _REFLECTION_PROBE_BOX_PROJECTION",
+                "subShaderIndex": 0,
+                "passIndex": 3,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "c9013cc09daf361f473226a3812315c0"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP",
+                "subShaderIndex": 0,
+                "passIndex": 1,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "d2e15c987219ec681afd1c31e43c8047"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _HERO_LOCAL_FADE _MAIN_LIGHT_SHADOWS",
+                "subShaderIndex": 0,
+                "passIndex": 3,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "d9817fd1b18090ff38cd8b1aa20ca98e"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "c2a3616153532644fadac471e74bbc0c",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Env/StylizedLit",
+                "shaderAssetGUID": "c2a3616153532644fadac471e74bbc0c",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP _ORMMAP",
+                "subShaderIndex": 0,
+                "passIndex": 4,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "e2a5f50dd76baa2dd636ad41541ccd29"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS",
+                "subShaderIndex": 0,
+                "passIndex": 2,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "ecf1da372293be08657b2f35d14e1217"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "650dd9526735d5b46b79224bc6e94025",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Unlit",
+                "shaderAssetGUID": "650dd9526735d5b46b79224bc6e94025",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "SHADOWS_SHADOWMASK _SURFACE_TYPE_TRANSPARENT",
+                "subShaderIndex": 0,
+                "passIndex": 6,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "ebe5406d7c430da96920a102548e03b9"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "c2a3616153532644fadac471e74bbc0c",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Env/StylizedLit",
+                "shaderAssetGUID": "c2a3616153532644fadac471e74bbc0c",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP _ORMMAP",
+                "subShaderIndex": 0,
+                "passIndex": 0,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "fc450f7d86f02a004986164a44209b3d"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "650dd9526735d5b46b79224bc6e94025",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Unlit",
+                "shaderAssetGUID": "650dd9526735d5b46b79224bc6e94025",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "SHADOWS_SHADOWMASK _SURFACE_TYPE_TRANSPARENT",
+                "subShaderIndex": 0,
+                "passIndex": 0,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "0c56ba38ccd2fd4981d565c93d56e232"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "650dd9526735d5b46b79224bc6e94025",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Unlit",
+                "shaderAssetGUID": "650dd9526735d5b46b79224bc6e94025",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "SHADOWS_SHADOWMASK _SURFACE_TYPE_TRANSPARENT",
+                "subShaderIndex": 0,
+                "passIndex": 2,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "1606f725f2210a72a4455b6e0798c5c1"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS",
+                "subShaderIndex": 0,
+                "passIndex": 3,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "1d92c82a94da7d634f22b42b293c6d1c"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS",
+                "subShaderIndex": 0,
+                "passIndex": 1,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "f5e13c72f874bc7c27e83ebcf7b38fda"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "933532a4fcc9baf4fa0491de14d08ed7",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Lit",
+                "shaderAssetGUID": "933532a4fcc9baf4fa0491de14d08ed7",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _REFLECTION_PROBE_ATLAS _REFLECTION_PROBE_BLENDING _REFLECTION_PROBE_BOX_PROJECTION",
+                "subShaderIndex": 0,
+                "passIndex": 2,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "2fba462d175d865e008c1fb346012589"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "c2a3616153532644fadac471e74bbc0c",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Env/StylizedLit",
+                "shaderAssetGUID": "c2a3616153532644fadac471e74bbc0c",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP _ORMMAP _WORLD_UV_WALL",
+                "subShaderIndex": 0,
+                "passIndex": 4,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "352abbebd107efbb2933cb93768e8ede"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "c2a3616153532644fadac471e74bbc0c",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Env/StylizedLit",
+                "shaderAssetGUID": "c2a3616153532644fadac471e74bbc0c",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP _ORMMAP",
+                "subShaderIndex": 0,
+                "passIndex": 2,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "4f0a1d71ef7470e9733f8ca81833efc7"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "c2a3616153532644fadac471e74bbc0c",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Env/StylizedLit",
+                "shaderAssetGUID": "c2a3616153532644fadac471e74bbc0c",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP _ORMMAP",
+                "subShaderIndex": 0,
+                "passIndex": 1,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "4dc6913e65cd4549ac9d96110c4a61a3"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "c2a3616153532644fadac471e74bbc0c",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Env/StylizedLit",
+                "shaderAssetGUID": "c2a3616153532644fadac471e74bbc0c",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP _ORMMAP _WORLD_UV_WALL",
+                "subShaderIndex": 0,
+                "passIndex": 3,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "64b6d181c988d989237e3e427e821f0e"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "c2a3616153532644fadac471e74bbc0c",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Env/StylizedLit",
+                "shaderAssetGUID": "c2a3616153532644fadac471e74bbc0c",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP _ORMMAP _WORLD_UV_WALL",
+                "subShaderIndex": 0,
+                "passIndex": 1,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "798e898aaa344543c2001b0f91eeffc8"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _HERO_LOCAL_FADE _MAIN_LIGHT_SHADOWS",
+                "subShaderIndex": 0,
+                "passIndex": 0,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "8e6eb550122e9283f9edba853e885a12"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "933532a4fcc9baf4fa0491de14d08ed7",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Lit",
+                "shaderAssetGUID": "933532a4fcc9baf4fa0491de14d08ed7",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _REFLECTION_PROBE_ATLAS _REFLECTION_PROBE_BLENDING _REFLECTION_PROBE_BOX_PROJECTION",
+                "subShaderIndex": 0,
+                "passIndex": 1,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "9c1628b379a99f5c617ebdd7163b789c"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "a692fae2e980a2649a97a8e4e52d60ff",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/ContactShadow",
+                "shaderAssetGUID": "a692fae2e980a2649a97a8e4e52d60ff",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "",
+                "subShaderIndex": 0,
+                "passIndex": 0,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "4c4a4cba0992772dff029b71b9cdb617"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _HERO_LOCAL_FADE _MAIN_LIGHT_SHADOWS _NORMALMAP",
+                "subShaderIndex": 0,
+                "passIndex": 2,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "e8f681fc3cac7123b2014632d1c6c763"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "c2a3616153532644fadac471e74bbc0c",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Env/StylizedLit",
+                "shaderAssetGUID": "c2a3616153532644fadac471e74bbc0c",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP _ORMMAP",
+                "subShaderIndex": 0,
+                "passIndex": 3,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "eee67c12390de97f6ddd874951853055"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "650dd9526735d5b46b79224bc6e94025",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Unlit",
+                "shaderAssetGUID": "650dd9526735d5b46b79224bc6e94025",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "SHADOWS_SHADOWMASK _SURFACE_TYPE_TRANSPARENT",
+                "subShaderIndex": 0,
+                "passIndex": 3,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "13533e7c76b5c4a92aa55b75bb46992d"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS",
+                "subShaderIndex": 0,
+                "passIndex": 0,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "165fc1e964b5cb73d6ef714a8397cfcc"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _HERO_LOCAL_FADE _MAIN_LIGHT_SHADOWS _NORMALMAP",
+                "subShaderIndex": 0,
+                "passIndex": 0,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "5e53849a7b2a3cd3b69499abd99940ee"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "933532a4fcc9baf4fa0491de14d08ed7",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Lit",
+                "shaderAssetGUID": "933532a4fcc9baf4fa0491de14d08ed7",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _REFLECTION_PROBE_ATLAS _REFLECTION_PROBE_BLENDING _REFLECTION_PROBE_BOX_PROJECTION",
+                "subShaderIndex": 0,
+                "passIndex": 8,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "8cf397ef1bb615d7371b2b141b100add"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "c2a3616153532644fadac471e74bbc0c",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Env/StylizedLit",
+                "shaderAssetGUID": "c2a3616153532644fadac471e74bbc0c",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP _ORMMAP _WORLD_UV_WALL",
+                "subShaderIndex": 0,
+                "passIndex": 2,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "9a770acfa507edab9821a50037c85c0a"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "650dd9526735d5b46b79224bc6e94025",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Unlit",
+                "shaderAssetGUID": "650dd9526735d5b46b79224bc6e94025",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "SHADOWS_SHADOWMASK _SURFACE_TYPE_TRANSPARENT",
+                "subShaderIndex": 0,
+                "passIndex": 5,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "ada7405daace31f882955eaa335058be"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _HERO_LOCAL_FADE _MAIN_LIGHT_SHADOWS",
+                "subShaderIndex": 0,
+                "passIndex": 1,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "be23ddefc872cabc245d1365011b6d53"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _NORMALMAP",
+                "subShaderIndex": 0,
+                "passIndex": 3,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "bdc36560591b19ce2c565de6292b3328"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _HERO_LOCAL_FADE _MAIN_LIGHT_SHADOWS _NORMALMAP",
+                "subShaderIndex": 0,
+                "passIndex": 1,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "bc57dfe5157edf4841faaf576e8d9207"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "650dd9526735d5b46b79224bc6e94025",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Unlit",
+                "shaderAssetGUID": "650dd9526735d5b46b79224bc6e94025",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "SHADOWS_SHADOWMASK _SURFACE_TYPE_TRANSPARENT",
+                "subShaderIndex": 0,
+                "passIndex": 4,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "e3b34e096198632d66aad5a117863253"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                    "type": 3
+                },
+                "shaderName": "BRANCH/Char/StylizedHero",
+                "shaderAssetGUID": "f2f2483c1d9b02b4faeb4a1880d2e90a",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _HERO_LOCAL_FADE _MAIN_LIGHT_SHADOWS",
+                "subShaderIndex": 0,
+                "passIndex": 2,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "e057f79b66efddb1a5383d5d8d8febe8"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "933532a4fcc9baf4fa0491de14d08ed7",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Lit",
+                "shaderAssetGUID": "933532a4fcc9baf4fa0491de14d08ed7",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _REFLECTION_PROBE_ATLAS _REFLECTION_PROBE_BLENDING _REFLECTION_PROBE_BOX_PROJECTION",
+                "subShaderIndex": 0,
+                "passIndex": 7,
+                "graphicsStateInfoSet": []
+            }
+        },
+        {
+            "first": {
+                "serializedVersion": "2",
+                "Hash": "f3eb0736caef2822be407da1219a5445"
+            },
+            "second": {
+                "shader": {
+                    "fileID": 4800000,
+                    "guid": "933532a4fcc9baf4fa0491de14d08ed7",
+                    "type": 3
+                },
+                "shaderName": "Universal Render Pipeline/Lit",
+                "shaderAssetGUID": "933532a4fcc9baf4fa0491de14d08ed7",
+                "shaderAssetLocalIdentifierInFile": 4800000,
+                "keywordNames": "EVALUATE_SH_VERTEX LIGHTMAP_SHADOW_MIXING PROBE_VOLUMES_L1 SHADOWS_SHADOWMASK _CLUSTER_LIGHT_LOOP _MAIN_LIGHT_SHADOWS _REFLECTION_PROBE_ATLAS _REFLECTION_PROBE_BLENDING _REFLECTION_PROBE_BOX_PROJECTION",
+                "subShaderIndex": 0,
+                "passIndex": 5,
+                "graphicsStateInfoSet": []
+            }
+        }
+    ],
+    "m_VertexLayoutInfoMap": [],
+    "m_RenderPassInfoMap": [],
+    "m_RenderStateMap": []
+}
